@@ -3,7 +3,7 @@
 Read this before doing anything. It records how the earlier Claude sessions worked on this site,
 so a new session (or a new account) carries on in exactly the same way.
 
-## 0. Start here: where things stand (2026-11-23)
+## 0. Start here: where things stand (2026-11-29)
 
 - **Live site:** https://sacleaninggroup.ca, deployed by Vercel from `main` about a minute after
   each merge. The last feature merge was PR #21 (2026-11-20). All work is on `main`.
@@ -16,11 +16,16 @@ so a new session (or a new account) carries on in exactly the same way.
   Commercial Spaces by type (offices, shops, stairwells & common areas, new builds)
   (`src/content/portfolio.ts`). Not in the menus; reached from "Come see spaces we've worked on"
   buttons under the galleries. Indexed. Add every new job photo to it too.
-- **Discounts page (`/discounts`, 2026-11-23):** under About. Seven groups, **no amounts** (the
-  client's rule): visitors mention it and get a better price. Content in `src/content/discounts.ts`.
+- **Discounts page (`/discounts`, 2026-11-23, redesigned 2026-11-29):** under About. Seven
+  groups, **no amounts** (the client's rule): visitors mention it and get a better price. Each
+  discount is its own section linking to its own blog post (`src/content/discounts.ts`,
+  `src/content/blog-discounts.ts`).
+- **Before & after photos (2026-11-29):** `scripts/photos/build-job-photos.mjs` has a `pair`
+  mode that joins a separate before photo (`src`) and after photo (`src2`). OnePro's blog posts
+  hold many such pairs; `BeforeAfterGallery` shows them on Deep Cleaning and Move-Out.
 - **Network:** this repo has its own cloud environment, "sa-cleaning-groups", which allows
-  docs.google.com (+ its export host), sacleaninggroup.ca, OnePro/Wix and the product brands'
-  sites. The feedback doc can be read with `curl -L .../export?format=zip` (§2).
+  docs.google.com (+ its export host), sacleaninggroup.ca, OnePro/Wix, the product brands' sites,
+  and (2026-11-29) mintcleaningproducts.com, thebarehome.ca and cdn.shopify.com. The feedback doc can be read with `curl -L .../export?format=zip` (§2).
 - **Images are served unoptimized** (`images.unoptimized: true`) because the Vercel image
   quota ran out. Don't turn the optimizer back on; prepare photos at final size (§8, "Blank
   photos on the live site").
@@ -561,13 +566,52 @@ _Fix:_ slide-in overflow on phones.
 - `stock-photos.ts`, the Photo Credits page and the Unsplash/Pexels image hosts were removed;
   `/photo-credits` redirects home.
 
-## 9. Waiting on the client (as of 2026-11-23)
+**Feedback doc round (2026-11-29)**
 
-- **Photos:**
+- The doc was rewritten with a new round (21 screenshots). Done:
+  - About "Why S&A": Our Team shows the client's team photo (`team-sa.webp`, nobody named);
+    Homes & Workplaces shows a home and an office side by side (office half TO REPLACE).
+  - Products We Trust: grouped as Products We Use / Chemicals We Love / Tools & Equipment, no
+    section photos (the sink-strainer and bathtub photos are gone); Windex picture from the
+    client; Fresh Lemon shows real lemons (Unsplash still life, not a cleaning photo; no job
+    source has one); "Hospital-grade disinfectants" replaced by Mint and The Bare Home
+    all-purpose cleaners (eco-friendly). The "hospital-grade" claim elsewhere is unchanged:
+    ask before removing it sitewide.
+  - Deep Cleaning and Move-Out: six before & after pairs each; Deep's second row is now
+    "Baseboards, cabinets & sills" with an inside-cabinet before & after.
+  - Airbnb: a furnished bedroom replaces the empty carpeted room; a third row shows an
+    open-plan condo.
+  - Strata: hero is a high-rise condo; Lobbies row shows a building stairwell (TO REPLACE with a
+    lobby/hallway/elevator); Amenity row shows a building gym climbing-wall before & after.
+    The street photo is off the site.
+  - Location pages: a "Deep, Move-Out, Airbnb & Post-Construction Cleaning in …" section with a
+    card per service, a quote box and a portfolio link (replaces the small link list).
+  - Our Work: header over a photo, categories in one tidy card. "Commercial" is now
+    "Commercial Move-In & Post-Construction" (Offices, Stairwells & Hallways, Before & After
+    only); the wrong shop/street/handrail/cabinet tiles are gone. An empty `commercialPortfolio`
+    is ready for real in-use commercial photos (restaurants, shops, offices, churches) and the
+    "Commercial Spaces" group appears once it has any.
+  - Discounts: hero over a photo (TO REPLACE with a seniors photo), a section per discount, and
+    seven new posts (copy and dates flagged for review).
+- Re-uploads found while picking: OnePro #198 is the Home Cleaning hero room, #189 the Airbnb
+  kitchen, #429/#304/#490/#087/#107 match photos already on the site. Always compare with
+  the `jobs/` contact sheet.
+- Still blocked: furnished offices, real commercial spaces in use, strata lobbies/elevators,
+  a seniors photo (see §9).
+
+## 9. Waiting on the client (as of 2026-11-29)
+
+- **Photos (2026-11-29 round):**
+  - **furnished offices** (desks, chairs, people's things): Home "Our Cleaning Services" card,
+    Custodian Offices/Lobbies rows and Clean Spaces cards, About Homes & Workplaces office half;
+  - **commercial spaces in use** (restaurant, grocery, shop, office, church, warehouse, medical
+    centre, hallways, stairs) for Custodian and the Our Work "Commercial Spaces" group;
+  - **strata common areas** (elevator, lobby, hallway, gym, meeting room) for Strata;
+  - **helping a senior** for the Discounts hero;
+- **Photos (earlier):**
   - **people cleaning** (black shirts, not looking at the camera) for the About "Our Team" card,
     from the client or the Instagram sources (the sandbox can't read Instagram);
   - **gyms, restaurants, daycares, hotels** jobs, to add those types to `/our-work`;
-  - a **Windex** bottle photo for Products We Trust;
   - **photos from the four new commercial sources** (image-permissions 11–14): blocked in the
     sandbox. Use them for the Custodian "Clean Spaces" cards (workstations, entrances, hallways),
     the office-checklist cover and the commercial area tiles, and add them to `/our-work`;
@@ -582,10 +626,10 @@ _Fix:_ slide-in overflow on phones.
     yellow chair) but only ~300px wide; the full-size original was requested;
   - their Instagram pictures for Home "Follow our journey" (`social-section.tsx`); the sandbox
     can't read Instagram;
-  - a real lemon/product photo for the Fresh Lemon card (it shows a clean sink for now).
   - (Car, bus and trailer photos are no longer needed: S&A doesn't offer car detailing.)
-- **Review by the client:** the reworded commercial tiles and area-page galleries from PR #21,
-  and the sink photo on the Fresh Lemon card.
+- **Review by the client:** the reworded commercial tiles and area-page galleries from PR #21;
+  the seven discount posts and the location-page service blurbs (2026-11-29); whether to drop
+  "hospital-grade" sitewide now that Products says eco-friendly.
 - **Add-ons:** whether to show prices.
 - **Products We Trust:** the real brand list (client will send later). `src/content/products.ts`
   is a placeholder modelled on a sample page the client sent.

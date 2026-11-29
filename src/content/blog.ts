@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 import kitchenAppliances from "@/assets/images/kitchen-appliances.jpg";
+import { discountPosts } from "@/content/blog-discounts";
 import { guidePosts } from "@/content/blog-guides";
 import { jobs } from "@/content/job-photos";
 
@@ -326,7 +327,7 @@ const allPosts: Post[] = [
   },
 ];
 
-export const posts: Post[] = [...guidePosts, ...allPosts];
+export const posts: Post[] = [...discountPosts, ...guidePosts, ...allPosts];
 
 export function getPost(slug: string) {
   return posts.find((post) => post.slug === slug);

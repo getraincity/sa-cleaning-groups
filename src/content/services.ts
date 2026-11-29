@@ -71,6 +71,12 @@ export type ServicePageData = {
     points: string[];
     image: SitePhoto;
   }[];
+  /** Before & after gallery under the photo rows (client feedback, 2026-11-29). */
+  beforeAfter?: {
+    title: string;
+    description: string;
+    items: { image: SitePhoto; title: string }[];
+  };
   audience: {
     title: string;
     description: string;
@@ -199,18 +205,31 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
       },
       {
         icon: "home",
-        eyebrow: "Appliances & details",
+        eyebrow: "Baseboards, cabinets & sills",
         title: "The Spots Everyone Skips",
-        text: "Ovens, trim, doors and switches are what make a home feel properly clean, and what a quick wipe leaves behind.",
+        text: "Baseboards, the insides of cabinets and the window sills are what make a home feel properly clean, and what a quick wipe leaves behind.",
         points: [
-          "Oven interior sprayed and wiped down",
           "Baseboards, door frames and doors wiped",
+          "Inside cabinets and drawers emptied of crumbs and wiped",
+          "Window sills, ledges and tracks dusted and wiped",
           "Light switches and door handles cleaned",
-          "Window ledges and sills dusted and wiped",
         ],
-        image: jobs.deepOven,
+        image: jobs.deepCabinet,
       },
     ],
+    beforeAfter: {
+      title: "See the Difference a Deep Clean Makes",
+      description:
+        "Real before & after photos from deep cleans: the grime that builds up slowly, and what it looks like once it's gone.",
+      items: [
+        { image: jobs.deepBaOven, title: "Oven interior" },
+        { image: jobs.deepBaCooktop, title: "Gas cooktop" },
+        { image: jobs.deepBaFridgeBin, title: "Fridge drawer" },
+        { image: jobs.deepBaVanity, title: "Bathroom counter & sink" },
+        { image: jobs.deepBaFreezer, title: "Freezer shelf" },
+        { image: jobs.deepBaTub, title: "Bathtub" },
+      ],
+    },
     audience: {
       title: "When a Deep Clean Makes Sense",
       description: "Most homes benefit from one deep clean to reset everything.",
@@ -418,6 +437,19 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
         image: jobs.moveOutSweeping,
       },
     ],
+    beforeAfter: {
+      title: "Before the Movers Left, After We Did",
+      description:
+        "Real before & after photos from move-out cleans: the spots landlords and new tenants check first.",
+      items: [
+        { image: jobs.moveBaCooktop, title: "Gas cooktop" },
+        { image: jobs.moveBaFridge, title: "Fridge drawers & shelves" },
+        { image: jobs.moveBaMicrowave, title: "Microwave" },
+        { image: jobs.moveBaToilet, title: "Toilet & bathroom floor" },
+        { image: jobs.moveBaBaseboard, title: "Baseboards" },
+        { image: jobs.moveBaSill, title: "Window sills" },
+      ],
+    },
     audience: {
       title: "Who Move-Out Cleaning Is For",
       description: "Anyone handing over a space, or about to move into one.",
@@ -608,7 +640,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
           "Floors vacuumed and mopped",
           "Mirrors and glass cleaned streak-free",
         ],
-        image: jobs.airbnbSheet,
+        image: jobs.airbnbBedroom,
       },
       {
         icon: "sparkles",
@@ -622,6 +654,19 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
           "Garbage and recycling emptied",
         ],
         image: jobs.airbnbKitchen,
+      },
+      {
+        icon: "home",
+        eyebrow: "Condo living spaces",
+        title: "Open-Plan Condos, Ready for Photos",
+        text: "Most Airbnbs in Vancouver are condos, where the kitchen and living room share one open space. We leave it bright, tidy and ready for the next guest.",
+        points: [
+          "Kitchen island, counters and appliance fronts wiped",
+          "Sofas straightened, tables and shelves dusted",
+          "Floors vacuumed and mopped",
+          "Windows and balcony doors wiped",
+        ],
+        image: jobs.airbnbLiving,
       },
     ],
     audience: {
@@ -1194,7 +1239,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
         "Common-area cleaning for strata and condo buildings across Greater Vancouver, BC: lobbies, hallways, stairwells, elevators and amenity rooms, quoted for each building.",
     },
     hero: {
-      image: jobs.strataHero,
+      image: jobs.strataView,
       tagline: "Common property, kept clean",
       title: ["Strata & Condo Building", "Cleaning in Vancouver, BC"],
       description: "Lobbies, hallways, stairwells and amenity rooms that residents are proud of.",
@@ -1214,16 +1259,17 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
     photoRows: [
       {
         icon: "key",
-        eyebrow: "Lobbies & hallways",
+        eyebrow: "Lobbies, hallways & stairwells",
         title: "First Impressions That Last",
-        text: "Entrances, lobbies and hallways are the first thing residents and visitors see. We keep them clean, safe and welcoming.",
+        text: "Entrances, lobbies, hallways and stairwells are the first thing residents and visitors see. We keep them clean, safe and welcoming.",
         points: [
           "Entrance glass and doors cleaned",
           "Hard floors swept and mopped, carpets vacuumed",
           "Elevators, handrails and buttons wiped down",
           "Wet-floor signage used whenever floors are drying",
         ],
-        image: jobs.strataFloor,
+        // TO REPLACE: a lobby, hallway or elevator from the client (feedback doc, 2026-11-29).
+        image: jobs.strataHero,
       },
       {
         icon: "building",
@@ -1236,7 +1282,7 @@ export const servicePages: Record<ServiceSlug, ServicePageData> = {
           "Glass and mirrors cleaned",
           "Garbage and recycling emptied",
         ],
-        image: jobs.strataVacuum,
+        image: jobs.strataGym,
       },
     ],
     audience: {

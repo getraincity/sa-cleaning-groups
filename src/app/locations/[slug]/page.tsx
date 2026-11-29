@@ -10,20 +10,27 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/schema";
 import {
   ArrowRightIcon,
+  BoxIcon,
   BuildingIcon,
+  CameraIcon,
   ChevronRightIcon,
+  HardHatIcon,
   HomeIcon,
+  LuggageIcon,
+  MailIcon,
   MapPinIcon,
   HeartIcon,
+  PhoneIcon,
   ShieldCheckIcon,
   SparklesIcon,
+  UsersIcon,
 } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeader, sectionSpacing } from "@/components/ui/section-header";
 import { areaAnswers } from "@/content/answers";
 import { getLocation, locations } from "@/content/locations";
 import { pageMetadata } from "@/lib/metadata";
-import { bookingLinks } from "@/lib/site";
+import { bookingLinks, siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -45,14 +52,46 @@ export async function generateMetadata({ params }: Props) {
   });
 }
 
-// The specific service pages, linked from every area page.
-const relatedServices = [
-  { label: "Deep cleaning", href: "/deep-cleaning" },
-  { label: "Move-out cleaning", href: "/move-out-cleaning" },
-  { label: "Airbnb cleaning", href: "/airbnb-cleaning" },
-  { label: "Post-construction cleaning", href: "/post-construction-cleaning" },
-  { label: "Office cleaning", href: "/office-cleaning" },
-  { label: "Strata cleaning", href: "/strata-cleaning" },
+// The specific service pages, described on every area page (client feedback, 2026-11-29:
+// "one section that specifically says we do deep cleans, move-in and out, Airbnb and
+// post-construction, with a description"). Copy follows the service pages themselves.
+const specialtyServices = [
+  {
+    Icon: SparklesIcon,
+    title: "Deep Cleaning",
+    href: "/deep-cleaning",
+    text: "A top-to-bottom clean for the places a regular visit skips: baseboards, door frames, inside cabinets, the oven and fridge, and detailed scrubbing of kitchens and bathrooms.",
+  },
+  {
+    Icon: BoxIcon,
+    title: "Move-In & Move-Out Cleaning",
+    href: "/move-out-cleaning",
+    text: "A thorough clean of an empty home, after the movers leave or before you unpack: inside cabinets, closets and appliances, bathrooms, floors and every room.",
+  },
+  {
+    Icon: LuggageIcon,
+    title: "Airbnb Cleaning",
+    href: "/airbnb-cleaning",
+    text: "Cleaning between guests for short-term rental hosts: beds made with your linen, kitchens and bathrooms reset, and every room left ready for the next check-in.",
+  },
+  {
+    Icon: HardHatIcon,
+    title: "Post-Construction Cleaning",
+    href: "/post-construction-cleaning",
+    text: "Fine dust and residue cleared after a renovation or build, so your home or workplace is ready to live or work in.",
+  },
+  {
+    Icon: BuildingIcon,
+    title: "Office Cleaning",
+    href: "/office-cleaning",
+    text: "Desks, shared kitchens, washrooms and floors kept clean on a schedule that suits your business.",
+  },
+  {
+    Icon: UsersIcon,
+    title: "Strata & Building Cleaning",
+    href: "/strata-cleaning",
+    text: "Lobbies, hallways, stairwells and amenity rooms kept clean and welcoming for residents and visitors.",
+  },
 ];
 
 const buttonClass =
@@ -208,6 +247,92 @@ export default async function LocationPage({ params }: Props) {
         title={`Cleaning in ${location.name}: Quick Answers`}
         description={`What ${location.short} clients ask first, answered in a few lines.`}
       />
+
+      {/* Specialty cleans, described, then ways to get in touch and see our work. */}
+      <section className={cn("px-5", sectionSpacing.y)}>
+        <div className="mx-auto max-w-[1240px]">
+          <SectionHeader
+            align="center"
+            eyebrow={{ icon: <SparklesIcon />, label: "Specialty cleaning" }}
+            title={`Deep, Move-Out, Airbnb & Post-Construction Cleaning in ${location.short}`}
+            description={`Beyond regular home and office cleaning, our team takes on the bigger jobs across ${location.name}.`}
+          />
+          <ul className="mt-12 mb-0 grid list-none grid-cols-3 gap-5 pl-0 max-lg:grid-cols-2 max-sm:grid-cols-1">
+            {specialtyServices.map(({ Icon, title, href, text }, index) => (
+              <li key={href}>
+                <Reveal delay={(index % 3) * 100} className="h-full">
+                  <Link
+                    href={href}
+                    className="group flex h-full flex-col rounded-[20px] bg-[#f7f5f4] p-7 no-underline transition-shadow duration-300 hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)]"
+                  >
+                    <span className="flex size-12 items-center justify-center rounded-xl bg-brand-tint text-[24px] text-brand transition-colors group-hover:bg-brand group-hover:text-white">
+                      <Icon />
+                    </span>
+                    <h3 className="mt-5 mb-2 font-heading text-[19px] leading-[26px] text-ink-soft">
+                      {title} in {location.short}
+                    </h3>
+                    <p className="mb-6 font-text text-[14px] leading-[22px] text-muted">{text}</p>
+                    <span className="mt-auto inline-flex items-center gap-1.5 font-text text-[14px] font-semibold text-brand">
+                      Learn more
+                      <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
+                    </span>
+                  </Link>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-10 grid grid-cols-[7fr_5fr] gap-5 max-lg:grid-cols-1">
+            <div className="rounded-[20px] bg-[#1c1c1e] p-8 max-sm:p-6">
+              <p className="mb-1 font-heading text-[22px] leading-8 font-bold text-white">
+                Get a quote in {location.short}
+              </p>
+              <p className="mb-6 font-text text-[15px] leading-6 text-white/70">
+                Tell us about the job and we&apos;ll get back to you with a price.
+              </p>
+              <div className="flex flex-wrap gap-3 max-sm:flex-col">
+                <Link
+                  href="/contact-us#message"
+                  className={cn(buttonClass, "bg-brand text-white hover:bg-brand-alt")}
+                >
+                  <MailIcon className="size-[18px]" />
+                  Contact us
+                </Link>
+                <a
+                  href={siteConfig.phoneHref}
+                  className={cn(
+                    buttonClass,
+                    "border border-white/25 text-white hover:bg-white hover:text-charcoal",
+                  )}
+                >
+                  <PhoneIcon className="size-[18px]" />
+                  {siteConfig.phone}
+                </a>
+              </div>
+            </div>
+            <Link
+              href="/our-work"
+              className="group flex flex-col justify-between gap-6 rounded-[20px] bg-[#f7f5f4] p-8 no-underline ring-1 ring-black/[0.06] transition-shadow duration-300 hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)] max-sm:p-6"
+            >
+              <span>
+                <span className="flex size-12 items-center justify-center rounded-xl bg-brand-tint text-[24px] text-brand">
+                  <CameraIcon />
+                </span>
+                <span className="mt-5 block font-heading text-[22px] leading-8 font-bold text-ink-soft">
+                  See our portfolio
+                </span>
+                <span className="block font-text text-[15px] leading-6 text-muted">
+                  Kitchens, bathrooms, offices and more, room by room.
+                </span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 font-text text-[15px] font-semibold text-brand">
+                Come see spaces we&apos;ve worked on
+                <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
+              </span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <PhotoGrid
         className="bg-[#f7f5f4]"
@@ -394,45 +519,25 @@ export default async function LocationPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Related services and reading, as plain links. */}
+      {/* Helpful reading for this area. */}
       <section className={cn("px-5", sectionSpacing.top)}>
-        <div className="mx-auto grid max-w-[1240px] grid-cols-2 gap-10 max-md:grid-cols-1 max-md:gap-8">
-          <div>
-            <h2 className="mt-0 mb-4 font-heading text-[24px] leading-8 text-ink-soft max-md:text-[22px]">
-              More Cleaning Services in {location.name}
-            </h2>
-            <ul className="mb-0 grid list-none gap-1 pl-0">
-              {relatedServices.map((service) => (
-                <li key={service.href}>
-                  <Link
-                    href={service.href}
-                    className="group inline-flex min-h-10 items-center gap-2 font-text text-[15px] font-semibold text-brand no-underline hover:underline"
-                  >
-                    {service.label} in {location.name}
-                    <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className="mt-0 mb-4 font-heading text-[24px] leading-8 text-ink-soft max-md:text-[22px]">
-              Helpful Guides for {location.short}
-            </h2>
-            <ul className="mb-0 grid list-none gap-1 pl-0">
-              {location.guides.map((guide) => (
-                <li key={guide.href}>
-                  <Link
-                    href={guide.href}
-                    className="group inline-flex min-h-10 items-center gap-2 font-text text-[15px] font-semibold text-brand no-underline hover:underline"
-                  >
-                    {guide.label}
-                    <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+        <div className="mx-auto max-w-[1240px]">
+          <h2 className="mt-0 mb-4 font-heading text-[24px] leading-8 text-ink-soft max-md:text-[22px]">
+            Helpful Guides for {location.short}
+          </h2>
+          <ul className="mb-0 flex list-none flex-wrap gap-x-8 gap-y-1 pl-0">
+            {location.guides.map((guide) => (
+              <li key={guide.href}>
+                <Link
+                  href={guide.href}
+                  className="group inline-flex min-h-10 items-center gap-2 font-text text-[15px] font-semibold text-brand no-underline hover:underline"
+                >
+                  {guide.label}
+                  <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

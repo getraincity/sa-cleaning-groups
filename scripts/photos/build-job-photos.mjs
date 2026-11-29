@@ -2,6 +2,7 @@
 // For each slot in job-photos.json: cut away the source's white frame, BEFORE/AFTER labels
 // and corner logo, crop to the slot's ratio, apply one shared light grade, export WebP to
 // src/assets/images/jobs/<slot>.webp.
+// mode "pair" (with src2): two separate photos, before | after.
 // Usage: node scripts/photos/build-job-photos.mjs [slot ...]
 // Raw files live in assets-incoming/raw/ (not committed; see assets-incoming/SOURCES.md).
 import fs from "node:fs";
@@ -94,16 +95,29 @@ const grade = (pipeline) =>
 
 async function build(slot) {
   const img = await load(slot.src);
+  // Pair mode: a separate BEFORE photo (src) and AFTER photo (src2), set side by side.
+  // `crops` holds an optional [x, y, w, h] fraction box for each of the two photos.
+  const img2 = slot.src2 ? await load(slot.src2) : null;
   const [bw, bh] = slot.size.split("x").map(Number);
   const ratio = bw / bh;
-  let boxes = slot.crop
-    ? [[slot.crop[0] * img.w, slot.crop[1] * img.h, slot.crop[2] * img.w, slot.crop[3] * img.h]]
-    : slot.mode === "full"
-      ? [[0, 0, img.w, img.h]]
-      : regions(img, slot.mode);
+  let boxes = img2
+    ? [img, img2].map((im, i) => {
+        const c = slot.crops?.[i] ?? [0, 0, 1, 1];
+        return [c[0] * im.w, c[1] * im.h, c[2] * im.w, c[3] * im.h];
+      })
+    : slot.crop
+      ? [[slot.crop[0] * img.w, slot.crop[1] * img.h, slot.crop[2] * img.w, slot.crop[3] * img.h]]
+      : slot.mode === "full"
+        ? [[0, 0, img.w, img.h]]
+        : regions(img, slot.mode);
   if (slot.trim) {
     const [t, r, b, l] = slot.trim;
-    boxes = boxes.map(([x, y, bw2, bh2]) => [x + bw2 * l, y + bh2 * t, bw2 * (1 - l - r), bh2 * (1 - t - b)]);
+    boxes = boxes.map(([x, y, bw2, bh2]) => [
+      x + bw2 * l,
+      y + bh2 * t,
+      bw2 * (1 - l - r),
+      bh2 * (1 - t - b),
+    ]);
   }
   const position = slot.pos ?? "centre";
   const maxW = slot.hero ? 2400 : Math.min(1600, Math.max(1000, Math.round((bw * 2) / 100) * 100));
@@ -113,11 +127,13 @@ async function build(slot) {
     // Before | after side by side: each half gets half the slot's width.
     const gap = 8;
     const halfRatio = ratio / 2;
-    const h = Math.round(Math.min(...boxes.map((b) => Math.min(b[3], b[2] / halfRatio)), maxW / ratio));
+    const h = Math.round(
+      Math.min(...boxes.map((b) => Math.min(b[3], b[2] / halfRatio)), maxW / ratio),
+    );
     const hw = Math.round(h * halfRatio);
     const halves = await Promise.all(
       boxes.map((b, i) =>
-        toSharp(img, b)
+        toSharp(img2 && i === 1 ? img2 : img, b)
           .resize(hw, h, { fit: "cover", position: slot.halves?.[i] ?? "centre" })
           .png()
           .toBuffer(),
@@ -137,7 +153,9 @@ async function build(slot) {
   }
   const file = path.join(outDir, `${slot.slot}.webp`);
   const info = await grade(out).webp({ quality: 80 }).toFile(file);
-  console.log(`${slot.slot}.webp  ${info.width}x${info.height}  ${Math.round(info.size / 1024)} KB`);
+  console.log(
+    `${slot.slot}.webp  ${info.width}x${info.height}  ${Math.round(info.size / 1024)} KB`,
+  );
 }
 
 for (const slot of slots) if (!only.length || only.includes(slot.slot)) await build(slot);

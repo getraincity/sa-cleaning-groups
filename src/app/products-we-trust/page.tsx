@@ -5,10 +5,9 @@ import { PageHero } from "@/components/sections/page-hero";
 import {
   ArrowRightIcon,
   HeartIcon,
-  HomeIcon,
   LeafIcon,
-  ShieldCheckIcon,
   SparklesIcon,
+  SprayIcon,
 } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeader, sectionSpacing } from "@/components/ui/section-header";
@@ -26,12 +25,11 @@ export const metadata = pageMetadata({
     "The eco-friendly cleaning products and equipment S&A Cleaning Group uses in Vancouver homes and workplaces.",
 });
 
-// Each category takes the colour scheme of the service it belongs to.
-const themeFor: Record<ProductCategory["service"], string> = {
-  home: "theme-home",
-  all: "theme-custodian",
+const iconFor: Record<ProductCategory["icon"], typeof LeafIcon> = {
+  spray: SprayIcon,
+  leaf: LeafIcon,
+  tools: SparklesIcon,
 };
-const iconFor = { home: HomeIcon, all: SparklesIcon } as const;
 
 const values = [
   {
@@ -45,9 +43,9 @@ const values = [
     text: "Safe around your furry family members and your kids.",
   },
   {
-    Icon: ShieldCheckIcon,
-    title: "Hospital-grade",
-    text: "Disinfectants that target germs on high-contact surfaces.",
+    Icon: SparklesIcon,
+    title: "Tough on grime",
+    text: "Proven products that cut grease, soap scum and everyday dirt.",
   },
 ];
 
@@ -163,64 +161,40 @@ export default function ProductsWeTrustPage() {
         </div>
       </section>
 
-      {/* One band per category: a photo beside the brands, alternating sides. */}
+      {/* One section per group (client feedback, 2026-11-29): Products We Use, Chemicals We
+          Love, Tools & Equipment. Brand cards only, no section photos. */}
       {productCategories.map((category, index) => {
-        const Icon = iconFor[category.service];
-        const flip = index % 2 === 1;
+        const Icon = iconFor[category.icon];
         return (
           <section
             key={category.id}
             id={category.id}
-            className={cn(
-              themeFor[category.service],
-              "scroll-mt-6 px-5",
-              sectionSpacing.y,
-              index % 2 === 0 && "bg-brand-wash",
-            )}
+            className={cn("scroll-mt-6 px-5", sectionSpacing.y, index % 2 === 0 && "bg-[#f7f5f4]")}
           >
-            <div
-              className={cn(
-                "mx-auto grid max-w-[1240px] items-center gap-14 max-lg:grid-cols-1 max-lg:gap-10",
-                flip ? "grid-cols-[7fr_5fr]" : "grid-cols-[5fr_7fr]",
-              )}
-            >
-              <Reveal
+            <div className="mx-auto max-w-[1240px]">
+              <SectionHeader
+                align="center"
+                eyebrow={{ icon: <Icon />, label: category.label }}
+                title={category.title}
+                description={category.description}
+              />
+              <ul
                 className={cn(
-                  "relative aspect-[5/4] overflow-hidden rounded-3xl max-lg:aspect-[16/10]",
-                  flip && "lg:order-2",
+                  "mt-12 mb-0 grid list-none gap-5 pl-0 max-sm:grid-cols-1",
+                  // Rows always fill: four across (two on tablets), or three across for six.
+                  category.brands.length % 4 === 0
+                    ? "grid-cols-4 max-lg:grid-cols-2"
+                    : "grid-cols-3 max-md:grid-cols-2",
                 )}
               >
-                <Image
-                  src={category.image}
-                  alt={category.alt}
-                  fill
-                  sizes="(max-width: 991px) 100vw, 40vw"
-                  className="object-cover photo-calm"
-                />
-                <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white/95 py-1.5 pr-4 pl-1.5 font-text text-[13px] font-semibold text-ink-soft">
-                  <span className="flex size-7 items-center justify-center rounded-full bg-brand text-[15px] text-white">
-                    <Icon />
-                  </span>
-                  {category.title}
-                </span>
-              </Reveal>
-
-              <div>
-                <SectionHeader
-                  eyebrow={{ icon: <Icon />, label: category.title }}
-                  title={`For ${category.title}`}
-                  description={category.description}
-                />
-                <ul className="mt-8 mb-0 grid list-none grid-cols-2 gap-4 pl-0 max-sm:grid-cols-1">
-                  {category.brands.map((brand, i) => (
-                    <li key={brand.name} className="sm:[&:last-child:nth-child(odd)]:col-span-2">
-                      <Reveal delay={(i % 2) * 90} className="h-full">
-                        <BrandCard brand={brand} />
-                      </Reveal>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                {category.brands.map((brand, i) => (
+                  <li key={brand.name}>
+                    <Reveal delay={(i % 4) * 90} className="h-full">
+                      <BrandCard brand={brand} />
+                    </Reveal>
+                  </li>
+                ))}
+              </ul>
             </div>
           </section>
         );

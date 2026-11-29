@@ -112,6 +112,8 @@ export const portfolio: PortfolioCategory[] = [
       jobs.productsLemon,
       jobs.postConstructionKitchen,
       jobs.homeTable,
+      jobs.aboutHomeHalf,
+      jobs.deepCabinet,
     ],
   },
   {
@@ -119,6 +121,13 @@ export const portfolio: PortfolioCategory[] = [
     title: "Ovens & Appliances",
     description: "Ovens, cooktops, fridges and microwaves, degreased inside and out.",
     photos: [
+      jobs.deepBaOven,
+      jobs.deepBaCooktop,
+      jobs.moveBaCooktop,
+      jobs.deepBaFridgeBin,
+      jobs.moveBaFridge,
+      jobs.deepBaFreezer,
+      jobs.moveBaMicrowave,
       jobs.homeOven,
       jobs.deepKitchen,
       ownPhotos.kitchenStove,
@@ -131,7 +140,6 @@ export const portfolio: PortfolioCategory[] = [
       jobs.homeCooktop,
       jobs.moveOutSweeping,
       jobs.blogAirbnb,
-      jobs.productsTools,
       jobs.aboutProducts,
     ],
   },
@@ -140,6 +148,9 @@ export const portfolio: PortfolioCategory[] = [
     title: "Bathrooms",
     description: "Showers, tubs, vanities and tile, scrubbed and shining.",
     photos: [
+      jobs.deepBaVanity,
+      jobs.deepBaTub,
+      jobs.moveBaToilet,
       jobs.gallerySofa,
       jobs.galleryMirror,
       jobs.aboutSweeping,
@@ -162,6 +173,10 @@ export const portfolio: PortfolioCategory[] = [
     title: "Living Rooms & Bedrooms",
     description: "Living rooms, bedrooms, closets and the little details in between.",
     photos: [
+      jobs.airbnbLiving,
+      jobs.airbnbBedroom,
+      jobs.strataView,
+      jobs.moveBaBaseboard,
       jobs.homeHero,
       jobs.homeBedroomMade,
       ownPhotos.livingRoom,
@@ -219,6 +234,7 @@ export const portfolio: PortfolioCategory[] = [
     title: "Windows, Glass & Balconies",
     description: "Windows, glass doors, railings and balconies, streak-free.",
     photos: [
+      jobs.moveBaSill,
       ownPhotos.cleaningWindows,
       jobs.homeWindowGlass,
       ownPhotos.cleaningWindowView,
@@ -235,13 +251,25 @@ export const portfolio: PortfolioCategory[] = [
   },
 ];
 
-/** Commercial work, by type of space (client feedback doc, 2026-11-22). */
-export const commercialPortfolio: PortfolioCategory[] = [
+/**
+ * Commercial spaces in everyday use: restaurants, shops, offices, churches, hallways and
+ * stairs (client feedback doc, 2026-11-29). TO REPLACE: no permitted source has photos of
+ * occupied commercial spaces yet; add them here as the client sends them. Until then the
+ * group is hidden (see portfolioGroups).
+ */
+export const commercialPortfolio: PortfolioCategory[] = [];
+
+/**
+ * Commercial move-in, deep and post-construction cleans: empty, newly finished offices and
+ * buildings (client feedback doc, 2026-11-29: "it should be a different category").
+ */
+export const commercialCleansPortfolio: PortfolioCategory[] = [
   {
     id: "offices",
     title: "Offices",
-    description: "Open-plan floors, private offices, meeting rooms and hallways.",
+    description: "Newly finished open-plan floors, private offices and meeting rooms.",
     photos: [
+      jobs.aboutOfficeHalf,
       jobs.custodianMeetingRooms,
       jobs.custodianOpenOffice,
       jobs.custodianHallway,
@@ -254,28 +282,22 @@ export const commercialPortfolio: PortfolioCategory[] = [
     ],
   },
   {
-    id: "retail",
-    title: "Shops & Retail",
-    description: "Shop floors, fitting rooms and stockrooms, ready for opening.",
-    photos: [jobs.custodianWindows, jobs.custodianDusting, jobs.custodianSteps],
+    id: "stairwells",
+    title: "Stairwells & Hallways",
+    description: "Building stairwells, steps and handrails, cleaned before move-in.",
+    photos: [jobs.strataHero, jobs.lobbyEntrance, jobs.blogCommercialCost],
   },
   {
-    id: "common-areas",
-    title: "Stairwells & Common Areas",
-    description: "Stairwells, handrails, entrances and building common areas.",
+    id: "commercial-before-after",
+    title: "Before & After",
+    description: "Construction dust, glue, drywall mud and grime, before and after.",
     photos: [
-      jobs.strataHero,
-      jobs.lobbyEntrance,
+      jobs.custodianScrubber,
+      jobs.officeMop,
+      jobs.custodianCart,
       jobs.custodianGlassWall,
-      jobs.blogCommercialCost,
-      jobs.strataFloor,
+      jobs.strataGym,
     ],
-  },
-  {
-    id: "fit-outs",
-    title: "New Builds & Fit-Outs",
-    description: "Drywall dust, glue and construction mess cleared before move-in.",
-    photos: [jobs.custodianScrubber, jobs.officeMop, jobs.custodianCart, jobs.custodianLadder],
   },
 ];
 
@@ -297,10 +319,16 @@ export const portfolioGroups: PortfolioGroup[] = [
   {
     id: "commercial",
     title: "Commercial Spaces",
-    description: "Offices, shops and buildings, by type of space.",
+    description: "Restaurants, shops, offices and buildings in everyday use.",
     categories: commercialPortfolio,
   },
-];
+  {
+    id: "commercial-cleans",
+    title: "Commercial Move-In & Post-Construction",
+    description: "Offices and buildings cleaned before move-in, after a fit-out or a deep clean.",
+    categories: commercialCleansPortfolio,
+  },
+].filter((group) => group.categories.length > 0);
 
 export const portfolioPhotoCount = portfolioGroups.reduce(
   (n, group) => n + group.categories.reduce((m, c) => m + c.photos.length, 0),

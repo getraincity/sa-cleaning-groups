@@ -122,6 +122,33 @@ import homeWindowGlassImg from "@/assets/images/jobs/homeWindowGlass.webp";
 import custodianOpenOfficeImg from "@/assets/images/jobs/custodianOpenOffice.webp";
 import custodianHallwayImg from "@/assets/images/jobs/custodianHallway.webp";
 import custodianMeetingRoomsImg from "@/assets/images/jobs/custodianMeetingRooms.webp";
+import deepCabinetImg from "@/assets/images/jobs/deepCabinet.webp";
+import deepBaOvenImg from "@/assets/images/jobs/deepBaOven.webp";
+import deepBaCooktopImg from "@/assets/images/jobs/deepBaCooktop.webp";
+import deepBaFridgeBinImg from "@/assets/images/jobs/deepBaFridgeBin.webp";
+import deepBaVanityImg from "@/assets/images/jobs/deepBaVanity.webp";
+import deepBaFreezerImg from "@/assets/images/jobs/deepBaFreezer.webp";
+import deepBaTubImg from "@/assets/images/jobs/deepBaTub.webp";
+import moveBaToiletImg from "@/assets/images/jobs/moveBaToilet.webp";
+import moveBaMicrowaveImg from "@/assets/images/jobs/moveBaMicrowave.webp";
+import moveBaBaseboardImg from "@/assets/images/jobs/moveBaBaseboard.webp";
+import moveBaSillImg from "@/assets/images/jobs/moveBaSill.webp";
+import moveBaCooktopImg from "@/assets/images/jobs/moveBaCooktop.webp";
+import moveBaFridgeImg from "@/assets/images/jobs/moveBaFridge.webp";
+import airbnbBedroomImg from "@/assets/images/jobs/airbnbBedroom.webp";
+import airbnbLivingImg from "@/assets/images/jobs/airbnbLiving.webp";
+import aboutHomeHalfImg from "@/assets/images/jobs/aboutHomeHalf.webp";
+import aboutOfficeHalfImg from "@/assets/images/jobs/aboutOfficeHalf.webp";
+import strataViewImg from "@/assets/images/jobs/strataView.webp";
+import strataGymImg from "@/assets/images/jobs/strataGym.webp";
+import discountsHeroImg from "@/assets/images/jobs/discountsHero.webp";
+import blogSeniorsImg from "@/assets/images/jobs/blogSeniors.webp";
+import blogMilitaryImg from "@/assets/images/jobs/blogMilitary.webp";
+import blogStudentsImg from "@/assets/images/jobs/blogStudents.webp";
+import blogFirstRespondersImg from "@/assets/images/jobs/blogFirstResponders.webp";
+import blogBundlesImg from "@/assets/images/jobs/blogBundles.webp";
+import blogFriendsImg from "@/assets/images/jobs/blogFriends.webp";
+import blogRecurringImg from "@/assets/images/jobs/blogRecurring.webp";
 
 /** A photo with its alt text, as the pages use it. */
 export type SitePhoto = StaticImageData & { alt: string };
@@ -570,5 +597,115 @@ export const jobs = {
   custodianMeetingRooms: photo(
     custodianMeetingRoomsImg,
     "Glass-walled offices and meeting rooms beside a workstation partition, cleaned",
+  ),
+  // Client feedback doc (2026-11-29): before & afters on Deep Clean and Move-Out, real rooms
+  // on Airbnb, and a home + office pair on About (the office half is TO REPLACE with a
+  // furnished office from the client).
+  deepCabinet: photo(
+    deepCabinetImg,
+    "Before and after: crumbs and stains on the floor of an under-sink cabinet, then wiped clean",
+  ),
+  deepBaOven: photo(
+    deepBaOvenImg,
+    "Before and after: a greasy oven with baked-on spills, then cleaned to a shine",
+  ),
+  deepBaCooktop: photo(
+    deepBaCooktopImg,
+    "Before and after: a gas cooktop with spills on the grates, then degreased",
+  ),
+  deepBaFridgeBin: photo(
+    deepBaFridgeBinImg,
+    "Before and after: a fridge drawer caked with old spills, then scrubbed clean",
+  ),
+  deepBaVanity: photo(
+    deepBaVanityImg,
+    "Before and after: a bathroom counter with rust and soap marks, then cleaned",
+  ),
+  deepBaFreezer: photo(
+    deepBaFreezerImg,
+    "Before and after: crumbs and spills on a freezer shelf, then wiped clean",
+  ),
+  deepBaTub: photo(
+    deepBaTubImg,
+    "Before and after: soap scum and grime in a bathtub corner, then scrubbed white",
+  ),
+  moveBaToilet: photo(
+    moveBaToiletImg,
+    "Before and after: a stained toilet and dusty floor, then cleaned and shining",
+  ),
+  moveBaMicrowave: photo(
+    moveBaMicrowaveImg,
+    "Before and after: food splatter inside a microwave, then wiped clean",
+  ),
+  moveBaBaseboard: photo(
+    moveBaBaseboardImg,
+    "Before and after: a scuffed, dusty baseboard, then wiped clean",
+  ),
+  moveBaSill: photo(moveBaSillImg, "Before and after: a dusty window sill, then wiped clean"),
+  moveBaCooktop: photo(
+    moveBaCooktopImg,
+    "Before and after: a gas cooktop with grates off and grime on the steel, then cleaned and reassembled",
+  ),
+  moveBaFridge: photo(
+    moveBaFridgeImg,
+    "Before and after: dirty fridge drawers and shelves, then cleaned and clear",
+  ),
+  airbnbBedroom: photo(
+    airbnbBedroomImg,
+    "A furnished bedroom with a white daybed, a nightstand, a desk and a wardrobe on clean wood-look floors",
+  ),
+  airbnbLiving: photo(
+    airbnbLivingImg,
+    "An open-plan condo with a white kitchen island, pendant lights and dark wood-look floors",
+  ),
+  aboutHomeHalf: photo(
+    aboutHomeHalfImg,
+    "A lived-in condo kitchen with wood cabinets, a breakfast bar and pendant lights, wiped down",
+  ),
+  aboutOfficeHalf: photo(
+    aboutOfficeHalfImg,
+    "An office with glass-walled rooms and a window looking out onto trees",
+  ),
+  strataView: photo(
+    strataViewImg,
+    "A high-rise condo with floor-to-ceiling windows, clean wood floors and a view over the river and mountains",
+  ),
+  strataGym: photo(
+    strataGymImg,
+    "Before and after: a climbing wall in a building gym covered in chalk marks, then the gym room cleaned",
+  ),
+  // Discounts page (2026-11-29): hero (TO REPLACE with a photo of helping seniors) and the
+  // covers of the seven discount posts.
+  discountsHero: photo(
+    discountsHeroImg,
+    "A bright double-height living room with a stone fireplace and a white staircase, freshly cleaned",
+  ),
+  blogSeniors: photo(
+    blogSeniorsImg,
+    "A bright dining area with a modern chandelier, built-in glass cabinets and warm wood floors",
+  ),
+  blogMilitary: photo(
+    blogMilitaryImg,
+    "A clean white kitchen with a stainless fridge, a black faucet and open upper cabinets",
+  ),
+  blogStudents: photo(
+    blogStudentsImg,
+    "An empty condo room with large windows and clean wood-look floors, ready for move-out",
+  ),
+  blogFirstResponders: photo(
+    blogFirstRespondersImg,
+    "A clean high-rise condo living room with polished wood floors and tower views",
+  ),
+  blogBundles: photo(
+    blogBundlesImg,
+    "A clean laundry room with a front-load washer and dryer, a farmhouse sink and white cabinets",
+  ),
+  blogFriends: photo(
+    blogFriendsImg,
+    "A clean open kitchen with a long wood island, pendant lights and white cabinets",
+  ),
+  blogRecurring: photo(
+    blogRecurringImg,
+    "A clean kitchen with a white island, black pendant lights and a stainless fridge",
   ),
 } satisfies Record<string, SitePhoto>;

@@ -3,19 +3,28 @@
 // The brand list started from the sample page the client sent (detailsbyladyt.ca/brands-&-trades).
 // The client's feedback doc (2026-11-22) added Dawn, Lysol bathroom cleaner, Windex, Pine-Sol,
 // a Shark vacuum, an Atrix backpack vacuum and a Vileda mop and bucket, and removed Bona.
+// Feedback doc (2026-11-29): three groups (Products We Use, Chemicals We Love, Tools &
+// Equipment), no section photos, a real Windex and lemon picture, and the "hospital-grade
+// disinfectants" card replaced by Mint and The Bare Home all-purpose cleaners (eco-friendly).
 
 import type { StaticImageData } from "next/image";
 import allensVinegar from "@/assets/images/products/allens-cleaning-vinegar.jpg";
 import atrixBackpack from "@/assets/images/products/atrix-backpack-vacuum.jpg";
+import bareHome from "@/assets/images/products/bare-home-all-purpose.jpg";
 import dawnDishSoap from "@/assets/images/products/dawn-dish-soap.jpg";
+// Unsplash, Lauren Mancke (unsplash.com/photos/sil2Hx4iupI): no job-photo source has a lemon,
+// and the client asked for a lemon picture (2026-11-29).
+import freshLemons from "@/assets/images/products/fresh-lemons.jpg";
 import lysolBathroom from "@/assets/images/products/lysol-bathroom-cleaner.jpg";
+import mintAllPurpose from "@/assets/images/products/mint-all-purpose.jpg";
 import mrsMeyers from "@/assets/images/products/mrs-meyers-multi-surface.jpg";
 import natureClean from "@/assets/images/products/nature-clean-multi-surface.jpg";
 import pineSol from "@/assets/images/products/pine-sol-original.jpg";
 import ragCompany from "@/assets/images/products/rag-company-microfibre.jpg";
 import sharkVacuum from "@/assets/images/products/shark-navigator-vacuum.jpg";
 import viledaMop from "@/assets/images/products/vileda-mop-bucket.jpg";
-import { jobs } from "@/content/job-photos";
+// Sent by the client in the feedback doc (2026-11-29).
+import windex from "@/assets/images/products/windex.webp";
 
 export type ProductBrand = {
   name: string;
@@ -35,44 +44,22 @@ export type ProductBrand = {
 export type ProductCategory = {
   id: string;
   title: string;
+  /** Short eyebrow label. */
+  label: string;
   description: string;
-  /** Which service the category belongs to, for its label and colour. */
-  service: "home" | "all";
-  image: StaticImageData;
-  alt: string;
+  icon: "spray" | "leaf" | "tools";
   brands: ProductBrand[];
 };
 
 export const productCategories: ProductCategory[] = [
   {
-    id: "home",
-    title: "Home Cleaning",
+    id: "products",
+    title: "Products We Use",
+    label: "Everyday products",
     description:
-      "Natural, eco-friendly products and the trusted household brands our team reaches for every day.",
-    service: "home",
-    image: jobs.productsSpray,
-    alt: jobs.productsSpray.alt,
+      "The trusted household brands our team reaches for on every visit, for grease, soap scum, glass and floors.",
+    icon: "spray",
     brands: [
-      {
-        name: "Nature Clean",
-        text: "Canadian-made, plant-based household cleaners for everyday surfaces.",
-        href: "https://natureclean.ca",
-        image: natureClean,
-        imageAlt: "A bottle of Nature Clean multi-surface cleaner",
-      },
-      {
-        name: "Allen's Cleaning Vinegar",
-        text: "Aged, filtered cleaning vinegar that cuts grease and grime naturally.",
-        image: allensVinegar,
-        imageAlt: "A jug of Allen's double-strength cleaning vinegar",
-      },
-      {
-        name: "Mrs. Meyer's Clean Day",
-        text: "Plant-derived cleaners for kitchens and bathrooms, with a fresh scent.",
-        href: "https://www.mrsmeyers.com",
-        image: mrsMeyers,
-        imageAlt: "A bottle of Mrs. Meyer's Clean Day multi-surface everyday cleaner",
-      },
       {
         name: "Dawn Dish Soap",
         text: "Cuts through grease on dishes, sinks, stovetops and range hoods.",
@@ -91,7 +78,8 @@ export const productCategories: ProductCategory[] = [
         name: "Windex",
         text: "A streak-free shine on windows, mirrors and glass doors.",
         href: "https://www.windex.com",
-        // TO REPLACE: no picture yet (windex.com blocks automated downloads).
+        image: windex,
+        imageAlt: "A spray bottle of Windex Glass & More multi-surface cleaner",
       },
       {
         name: "Pine-Sol",
@@ -100,11 +88,56 @@ export const productCategories: ProductCategory[] = [
         image: pineSol,
         imageAlt: "A bottle of Pine-Sol Original multi-surface cleaner with pine cones",
       },
+    ],
+  },
+  {
+    id: "chemicals",
+    title: "Chemicals We Love",
+    label: "Eco-friendly",
+    description:
+      "Natural, plant-based and eco-friendly cleaners that are gentle on people, pets and the planet.",
+    icon: "leaf",
+    brands: [
+      {
+        name: "Mint All Purpose Cleaner",
+        text: "A refillable, biodegradable, eco-friendly all-purpose cleaner for everyday surfaces.",
+        href: "https://mintcleaningproducts.com",
+        image: mintAllPurpose,
+        imageAlt: "A bottle of Mint All Purpose cleaner, bergamot and mint",
+      },
+      {
+        name: "The Bare Home All Purpose Cleaner",
+        text: "A plant-based, eco-friendly all-purpose cleaner in a refillable glass bottle.",
+        href: "https://thebarehome.ca",
+        image: bareHome,
+        imageAlt: "A glass spray bottle of The Bare Home All Purpose Cleaner, bergamot and lime",
+        imageFit: "cover",
+      },
+      {
+        name: "Nature Clean",
+        text: "Canadian-made, plant-based household cleaners for everyday surfaces.",
+        href: "https://natureclean.ca",
+        image: natureClean,
+        imageAlt: "A bottle of Nature Clean multi-surface cleaner",
+      },
+      {
+        name: "Mrs. Meyer's Clean Day",
+        text: "Plant-derived cleaners for kitchens and bathrooms, with a fresh scent.",
+        href: "https://www.mrsmeyers.com",
+        image: mrsMeyers,
+        imageAlt: "A bottle of Mrs. Meyer's Clean Day multi-surface everyday cleaner",
+      },
+      {
+        name: "Allen's Cleaning Vinegar",
+        text: "Aged, filtered cleaning vinegar that cuts grease and grime naturally.",
+        image: allensVinegar,
+        imageAlt: "A jug of Allen's double-strength cleaning vinegar",
+      },
       {
         name: "Fresh Lemon",
         text: "Real lemons: a natural way to cut grease, lift stains and leave a fresh scent.",
-        image: jobs.productsLemon,
-        imageAlt: jobs.productsLemon.alt,
+        image: freshLemons,
+        imageAlt: "Whole and halved fresh lemons on a white cloth",
         imageFit: "cover",
       },
     ],
@@ -112,10 +145,9 @@ export const productCategories: ProductCategory[] = [
   {
     id: "tools",
     title: "Tools & Equipment",
+    label: "Tools & equipment",
     description: "The equipment behind a deeper, healthier clean in every home and workplace.",
-    service: "all",
-    image: jobs.productsTools,
-    alt: jobs.productsTools.alt,
+    icon: "tools",
     brands: [
       {
         name: "The Rag Company",
@@ -144,10 +176,6 @@ export const productCategories: ProductCategory[] = [
         href: "https://www.vileda.ca",
         image: viledaMop,
         imageAlt: "A Vileda EasyWring spin mop and bucket beside its box",
-      },
-      {
-        name: "Hospital-grade disinfectants",
-        text: "Eco-friendly disinfectants that target bacteria and viruses on high-contact surfaces.",
       },
     ],
   },
