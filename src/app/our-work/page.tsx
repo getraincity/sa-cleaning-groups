@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { SparklesIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeader, sectionSpacing } from "@/components/ui/section-header";
+import { jobs } from "@/content/job-photos";
 import { portfolioGroups, portfolioPhotoCount } from "@/content/portfolio";
 import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbJsonLd } from "@/lib/schema";
@@ -29,31 +30,49 @@ export default function OurWorkPage() {
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Our Work", path: "/our-work" }])} />
 
-      <section className={cn("bg-[#f7f5f2] px-5", sectionSpacing.top, "pb-[56px]")}>
-        <div className="mx-auto max-w-[1440px]">
+      {/* Header over a photo, then the categories in one tidy card (client feedback,
+          2026-11-29: "needs a background pic and organize the words and buttons"). */}
+      <section className="relative isolate overflow-hidden px-5 pt-[120px] pb-[96px] max-md:pt-[88px] max-md:pb-[64px]">
+        <Image
+          src={jobs.homeHero}
+          alt=""
+          fill
+          loading="eager"
+          fetchPriority="high"
+          sizes="100vw"
+          className="-z-20 object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-[#000000a6]" />
+        <div className="mx-auto max-w-[1100px]">
           <SectionHeader
             as="h1"
             align="center"
+            tone="dark"
             eyebrow={{ icon: <SparklesIcon />, label: "Our work" }}
             title="Spaces We've Worked On"
-            description={`${portfolioPhotoCount} photos of homes, condos, offices and shops after a professional clean. Pick a room or a type of space to jump straight to it.`}
+            description={`${portfolioPhotoCount} photos from real cleans: homes and condos room by room, and commercial spaces by type. Pick a category to jump straight to it.`}
           />
           <nav
             aria-label="Photo categories"
-            className="mx-auto mt-8 flex max-w-[1100px] flex-col gap-4"
+            className="mt-10 rounded-[24px] bg-white p-3 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)] max-sm:p-2"
           >
-            {portfolioGroups.map((group) => (
+            {portfolioGroups.map((group, index) => (
               <div
                 key={group.id}
-                className="flex items-center justify-center gap-3 max-md:flex-col max-md:gap-2"
+                className={cn(
+                  "grid grid-cols-[240px_1fr] items-start gap-4 rounded-[18px] p-4 max-md:grid-cols-1 max-md:gap-3",
+                  index % 2 === 1 && "bg-[#f7f5f4]",
+                )}
               >
-                <a
-                  href={`#${group.id}`}
-                  className="inline-flex min-h-[40px] shrink-0 items-center font-text text-[13px] leading-5 font-semibold tracking-[0.06em] text-ink-soft uppercase no-underline hover:text-brand"
-                >
-                  {group.title}
+                <a href={`#${group.id}`} className="group/label block pt-1.5 no-underline">
+                  <span className="block font-heading text-[16px] leading-6 font-bold text-ink-soft group-hover/label:text-brand">
+                    {group.title}
+                  </span>
+                  <span className="block font-text text-[13px] leading-5 text-muted">
+                    {group.categories.reduce((n, c) => n + c.photos.length, 0)} photos
+                  </span>
                 </a>
-                <ul className="m-0 flex list-none flex-wrap justify-center gap-2 p-0">
+                <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
                   {group.categories.map((category) => (
                     <li key={category.id}>
                       <a

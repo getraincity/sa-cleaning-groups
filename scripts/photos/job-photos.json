@@ -1,1141 +1,1390 @@
 {
- "_doc": "Slot -> real job photo. src = file in assets-incoming/raw; mode: full | framed (white border + corner logo) | after | before | ba (before|after side by side, labels and logo cropped out). size = desktop slot box (w x h) used for the crop ratio. pos = sharp crop position. See scripts/photos/build-job-photos.mjs.",
- "slots": [
-  {
-   "slot": "officeHallway",
-   "page": "/",
-   "section": "Our Cleaning Services: commercial card",
-   "old": "commercial/glass-hallway.jpg",
-   "src": "onepro-078.jpg",
-   "mode": "framed",
-   "size": "600x450",
-   "alt": "A bright, empty open-plan office with new carpet tiles after a commercial clean"
-  },
-  {
-   "slot": "homeHero",
-   "page": "/home-cleaning",
-   "section": "Hero",
-   "src": "onepro-029.jpg",
-   "mode": "full",
-   "size": "1440x764",
-   "hero": true,
-   "alt": "A bright living room with a stone fireplace, a sofa and a wall of windows after a deep clean"
-  },
-  {
-   "slot": "homeKitchenSink",
-   "page": "/home-cleaning",
-   "section": "Every Room: Kitchens",
-   "src": "onepro-094.jpg",
-   "mode": "framed",
-   "size": "588x470",
-   "alt": "A spotless white farmhouse sink and quartz counter, with the drawers open after cleaning"
-  },
-  {
-   "slot": "homeBedroom",
-   "page": "/our-work",
-   "section": "Our Work gallery (moved off its page 2026-11-22)",
-   "src": "onepro-050.jpg",
-   "mode": "framed",
-   "size": "588x470",
-   "alt": "A freshly cleaned bedroom with oak floors, grey walls and a console table under the TV"
-  },
-  {
-   "slot": "homeWindowSpray",
-   "page": "/our-work",
-   "section": "Our Work gallery (moved off its page 2026-11-22)",
-   "src": "onepro-015.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: a dusty window sill and track, then wiped clean"
-  },
-  {
-   "slot": "homeStove",
-   "page": "/home-cleaning",
-   "section": "Care: Eco-friendly",
-   "src": "onepro-007.jpg",
-   "mode": "full",
-   "size": "389x350",
-   "pos": "left",
-   "alt": "The polished stainless-steel front and control panel of a range after cleaning"
-  },
-  {
-   "slot": "homePro",
-   "page": "/home-cleaning",
-   "section": "Care: Professionals",
-   "src": "onepro-040.jpg",
-   "mode": "framed",
-   "size": "389x350",
-   "pos": "right",
-   "alt": "A cordless wet vacuum cleaning the tile floor of a bright condo with a balcony view"
-  },
-  {
-   "slot": "homePets",
-   "page": "/home-cleaning",
-   "section": "Care: Pet-friendly",
-   "src": "onepro-104.jpg",
-   "mode": "ba",
-   "size": "389x350",
-   "alt": "Before and after: a vacuum brush roll full of pet hair, then the bedroom carpet vacuumed clean"
-  },
-  {
-   "slot": "homeMicrowave",
-   "page": "/home-cleaning",
-   "section": "Gallery",
-   "src": "onepro-064.jpg",
-   "mode": "ba",
-   "size": "456x300",
-   "alt": "Before and after: a stained microwave interior, then degreased and wiped clean",
-   "trim": [
-    0,
-    0,
-    0.22,
-    0
-   ]
-  },
-  {
-   "slot": "homeOven",
-   "page": "/home-cleaning",
-   "section": "Gallery",
-   "src": "onepro-030.jpg",
-   "mode": "ba",
-   "size": "456x300",
-   "alt": "Before and after: a greasy oven interior and door glass, then cleaned to a shine"
-  },
-  {
-   "slot": "homeCooktop",
-   "page": "/home-cleaning",
-   "section": "Gallery",
-   "src": "onepro-101.jpg",
-   "mode": "ba",
-   "size": "456x300",
-   "alt": "Before and after: a cooktop edge streaked with grease, then wiped clean"
-  },
-  {
-   "slot": "homeUnloading",
-   "page": "/home-cleaning",
-   "section": "Gallery",
-   "src": "onepro-024.jpg",
-   "mode": "full",
-   "size": "456x300",
-   "alt": "A carpet cleaning machine working across a beige bedroom carpet"
-  },
-  {
-   "slot": "homeDishwasher",
-   "page": "/home-cleaning",
-   "section": "Gallery (wide)",
-   "src": "onepro-034.jpg",
-   "mode": "full",
-   "size": "928x300",
-   "pos": "centre",
-   "alt": "A clean modern kitchen with a long wood island, pendant lights and white cabinets"
-  },
-  {
-   "slot": "homeDrawers",
-   "page": "/home-cleaning",
-   "section": "Gallery (wide)",
-   "src": "onepro-049.jpg",
-   "mode": "framed",
-   "size": "692x300",
-   "pos": "centre",
-   "alt": "A built-in closet with shelves and drawers above a freshly vacuumed carpet"
-  },
-  {
-   "slot": "homeShowerHandle",
-   "page": "/home-cleaning",
-   "section": "Gallery (narrow)",
-   "src": "onepro-047.jpg",
-   "mode": "framed",
-   "size": "220x300",
-   "alt": "A clean walk-in shower with white tile, a black shower set and a wall-hung toilet"
-  },
-  {
-   "slot": "homeDoorFrame",
-   "page": "/home-cleaning",
-   "section": "Gallery (narrow)",
-   "src": "ladyt-131.jpg",
-   "mode": "full",
-   "size": "220x300",
-   "alt": "A wiped-clean double light switch on a white wall"
-  },
-  {
-   "slot": "homeTable",
-   "page": "/home-cleaning",
-   "section": "Gallery (narrow)",
-   "src": "ladyt-138.jpg",
-   "mode": "full",
-   "size": "220x300",
-   "alt": "A gloved hand wiping crumbs and dust off a counter with a green cloth"
-  },
-  {
-   "slot": "deepHero",
-   "page": "/deep-cleaning",
-   "section": "Hero",
-   "src": "onepro-111.jpg",
-   "mode": "full",
-   "size": "1440x686",
-   "hero": true,
-   "alt": "A living room with gleaming dark hardwood floors and a fireplace after a deep clean"
-  },
-  {
-   "slot": "deepKitchen",
-   "page": "/deep-cleaning",
-   "section": "The Hardest-Working Room",
-   "src": "onepro-086.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: a dusty stainless gas range, then cleaned and polished"
-  },
-  {
-   "slot": "deepOven",
-   "page": "/deep-cleaning",
-   "section": "The Hardest-Working Room",
-   "src": "onepro-103.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: grimy oven racks and floor, then deep cleaned"
-  },
-  {
-   "slot": "moveOutHero",
-   "page": "/move-out-cleaning",
-   "section": "Hero",
-   "src": "onepro-003.jpg",
-   "mode": "full",
-   "size": "1440x686",
-   "hero": true,
-   "alt": "An empty, freshly cleaned condo living room with floor-to-ceiling windows over the river"
-  },
-  {
-   "slot": "moveOutRug",
-   "page": "/move-out-cleaning",
-   "section": "Every Corner",
-   "src": "onepro-038.jpg",
-   "mode": "after",
-   "size": "588x470",
-   "alt": "A bedroom with freshly cleaned carpet showing neat vacuum lines"
-  },
-  {
-   "slot": "moveOutSweeping",
-   "page": "/move-out-cleaning",
-   "section": "Every Corner",
-   "src": "onepro-063.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: a fridge with food spills on the shelves, then scrubbed clean"
-  },
-  {
-   "slot": "airbnbHero",
-   "page": "/airbnb-cleaning",
-   "section": "Hero",
-   "src": "onepro-107.jpg",
-   "mode": "full",
-   "size": "1440x766",
-   "hero": true,
-   "alt": "Cleaning gear set down in a high-rise condo with a view of downtown Vancouver and the mountains"
-  },
-  {
-   "slot": "airbnbSheet",
-   "page": "/airbnb-cleaning",
-   "section": "Fresh Rooms",
-   "src": "onepro-054.jpg",
-   "mode": "framed",
-   "size": "588x470",
-   "alt": "A media room with freshly groomed carpet and a wall-mounted TV"
-  },
-  {
-   "slot": "airbnbKitchen",
-   "page": "/airbnb-cleaning",
-   "section": "Fresh Rooms",
-   "src": "onepro-100.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "alt": "A clean condo kitchen corner with a gas cooktop, a dish rack and under-cabinet lights"
-  },
-  {
-   "slot": "postConstructionHero",
-   "page": "/post-construction-cleaning",
-   "section": "Hero",
-   "src": "onepro-084.jpg",
-   "mode": "framed",
-   "size": "1440x686",
-   "hero": true,
-   "pos": "centre",
-   "alt": "A newly built white kitchen with a large island and pendant lights after a post-construction clean"
-  },
-  {
-   "slot": "postConstructionMop",
-   "page": "/post-construction-cleaning",
-   "section": "Fine Dust Gets Everywhere",
-   "src": "onepro-090.jpg",
-   "mode": "after",
-   "size": "588x470",
-   "alt": "A renovated room with clean hardwood floors after the floor protection came up"
-  },
-  {
-   "slot": "postConstructionKitchen",
-   "page": "/post-construction-cleaning",
-   "section": "Fine Dust Gets Everywhere",
-   "src": "onepro-089.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: counters and drawers covered in renovation dust, then cleaned"
-  },
-  {
-   "slot": "officeHero",
-   "page": "/office-cleaning",
-   "section": "Hero",
-   "src": "onepro-069.jpg",
-   "mode": "full",
-   "size": "1440x686",
-   "hero": true,
-   "alt": "A bright open-plan office with carpet tiles and a row of windows after cleaning"
-  },
-  {
-   "slot": "officeVacuum",
-   "page": "/office-cleaning",
-   "section": "Workspaces Your Team Enjoys",
-   "src": "onepro-070.jpg",
-   "mode": "after",
-   "size": "588x470",
-   "alt": "A newly finished office corridor with glass-walled rooms, cleaned and ready for move-in"
-  },
-  {
-   "slot": "officeMop",
-   "page": "/office-cleaning",
-   "section": "Workspaces Your Team Enjoys",
-   "src": "onepro-073.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: glue marks on a vinyl plank floor, then cleaned off"
-  },
-  {
-   "slot": "strataHero",
-   "page": "/strata-cleaning",
-   "section": "Hero",
-   "src": "onepro-052.jpg",
-   "mode": "framed",
-   "size": "1440x686",
-   "hero": true,
-   "pos": "centre",
-   "alt": "A bright stairwell with lit steps, a black railing and hanging pendant lights"
-  },
-  {
-   "slot": "strataFloor",
-   "page": "/strata-cleaning",
-   "section": "First Impressions",
-   "src": "onepro-008.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "alt": "A condo building beside tall evergreen trees",
-   "pos": "bottom"
-  },
-  {
-   "slot": "strataVacuum",
-   "page": "/strata-cleaning",
-   "section": "First Impressions",
-   "src": "onepro-018.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: a grimy condo balcony floor and railing glass, then cleaned"
-  },
-  {
-   "slot": "custodianHero",
-   "page": "/custodian-services",
-   "section": "Hero",
-   "src": "onepro-077.jpg",
-   "mode": "framed",
-   "size": "1440x794",
-   "hero": true,
-   "pos": "centre",
-   "alt": "A long office corridor with glass-walled rooms after a commercial clean"
-  },
-  {
-   "slot": "custodianTeam",
-   "page": "/our-work",
-   "section": "Our Work gallery (moved off its page 2026-11-22)",
-   "src": "onepro-071.jpg",
-   "mode": "after",
-   "size": "588x470",
-   "alt": "A bright open-plan office with new carpet tiles, cleared and vacuumed"
-  },
-  {
-   "slot": "lobbyEntrance",
-   "page": "/custodian-services",
-   "section": "Clean Spaces, Ready for Business: stairwells",
-   "old": "commercial/lobby-wet-floor.jpg",
-   "src": "onepro-076.jpg",
-   "mode": "framed",
-   "size": "588x470",
-   "alt": "A clean commercial stairwell with wood-look steps and a white handrail"
-  },
-  {
-   "slot": "custodianGlassWall",
-   "page": "/custodian-services",
-   "section": "Care for Every Kind of Space: High-touch surfaces",
-   "src": "onepro-072.jpg",
-   "mode": "ba",
-   "size": "588x470",
-   "alt": "Before and after: a stair handrail with black grime and fingerprints, then wiped clean"
-  },
-  {
-   "slot": "custodianWindows",
-   "page": "/custodian-services",
-   "section": "Clean Spaces, Ready for Business",
-   "src": "onepro-011.jpg",
-   "mode": "full",
-   "size": "335x251",
-   "alt": "A long, clean shop floor under a skylight"
-  },
-  {
-   "slot": "custodianDusting",
-   "page": "/custodian-services",
-   "section": "Clean Spaces, Ready for Business",
-   "src": "onepro-080.jpg",
-   "mode": "framed",
-   "size": "335x251",
-   "alt": "New fitting rooms with wood floors and mirrors in a cleaned retail store"
-  },
-  {
-   "slot": "custodianScrubber",
-   "page": "/custodian-services",
-   "section": "Gallery",
-   "src": "onepro-074.jpg",
-   "mode": "ba",
-   "size": "456x300",
-   "alt": "Before and after: drywall dust along a carpet edge, then vacuumed away"
-  },
-  {
-   "slot": "custodianCart",
-   "page": "/custodian-services",
-   "section": "Gallery",
-   "src": "onepro-075.jpg",
-   "mode": "ba",
-   "size": "456x300",
-   "alt": "Before and after: drywall mud on a vinyl floor, then removed"
-  },
-  {
-   "slot": "custodianSteps",
-   "page": "/our-work",
-   "section": "Our Work gallery (moved off its page 2026-11-22)",
-   "src": "onepro-081.jpg",
-   "mode": "framed",
-   "size": "456x300",
-   "alt": "A clean retail corner with black shelving and white walls"
-  },
-  {
-   "slot": "custodianLadder",
-   "page": "/custodian-services",
-   "section": "Gallery",
-   "src": "onepro-068.jpg",
-   "mode": "full",
-   "size": "456x300",
-   "alt": "New wood cabinets with the drawers open, wiped down after installation"
-  },
-  {
-   "slot": "aboutHero",
-   "page": "/about-us",
-   "section": "Hero",
-   "src": "onepro-005.jpg",
-   "mode": "full",
-   "size": "1440x734",
-   "hero": true,
-   "alt": "A spotless modern kitchen with a white island, black cabinets and stainless appliances"
-  },
-  {
-   "slot": "aboutTeam",
-   "page": "/about-us",
-   "section": "Why Vancouver Chooses S&A: Our Team",
-   "src": "onepro-025.jpg",
-   "mode": "full",
-   "size": "451x451",
-   "alt": "A hand using an upholstery tool to clean a carpeted stair"
-  },
-  {
-   "slot": "aboutCrew",
-   "page": "/about-us",
-   "section": "Why Vancouver Chooses S&A: Our Promise",
-   "src": "onepro-096.jpg",
-   "mode": "ba",
-   "size": "451x451",
-   "alt": "Before and after: a dusty bathroom floor and toilet, then scrubbed clean"
-  },
-  {
-   "slot": "aboutWorkplace",
-   "page": "/about-us",
-   "section": "Why Vancouver Chooses S&A: Homes & Workplaces",
-   "src": "onepro-115.jpg",
-   "mode": "full",
-   "size": "451x451",
-   "alt": "An empty open-concept condo with a clean kitchen and wood floors"
-  },
-  {
-   "slot": "aboutProducts",
-   "page": "/about-us",
-   "section": "Products & Equipment: Cleaning Products",
-   "src": "ladyt-137.jpg",
-   "mode": "full",
-   "size": "608x380",
-   "alt": "A gloved hand holding a scrubbed-clean sink strainer beside a scrub brush"
-  },
-  {
-   "slot": "aboutVan",
-   "page": "/about-us",
-   "section": "Products & Equipment: Cleaning Equipment",
-   "src": "onepro-023.jpg",
-   "mode": "full",
-   "size": "608x380",
-   "alt": "A carpet cleaning machine in a bright, empty bedroom"
-  },
-  {
-   "slot": "gallerySofa",
-   "page": "/about-us",
-   "section": "Spotless Results gallery",
-   "src": "onepro-035.jpg",
-   "mode": "full",
-   "size": "694x432",
-   "alt": "A bright new bathroom with a freestanding tub and a glass shower"
-  },
-  {
-   "slot": "aboutSideboard",
-   "page": "/about-us",
-   "section": "Spotless Results gallery (wide)",
-   "src": "onepro-019.jpg",
-   "mode": "framed",
-   "size": "694x210",
-   "pos": "centre",
-   "alt": "A clean balcony with a black railing looking out over green trees"
-  },
-  {
-   "slot": "galleryMirror",
-   "page": "/about-us",
-   "section": "Spotless Results gallery (wide)",
-   "src": "onepro-041.jpg",
-   "mode": "framed",
-   "size": "694x210",
-   "pos": "bottom",
-   "alt": "A marble-look bathroom with clear shower glass and a tidy vanity"
-  },
-  {
-   "slot": "aboutSweeping",
-   "page": "/about-us",
-   "section": "Spotless Results gallery",
-   "src": "onepro-046.jpg",
-   "mode": "framed",
-   "size": "341x432",
-   "alt": "A bathroom vanity with white subway tile and a glass shower, wiped clean"
-  },
-  {
-   "slot": "aboutVacuuming",
-   "page": "/about-us",
-   "section": "Spotless Results gallery",
-   "src": "onepro-045.jpg",
-   "mode": "framed",
-   "size": "341x432",
-   "alt": "A bedroom corner with fresh vacuum lines on the carpet"
-  },
-  {
-   "slot": "productsSink",
-   "page": "/products-we-trust",
-   "section": "Hero",
-   "src": "onepro-032.jpg",
-   "mode": "ba",
-   "size": "1440x706",
-   "hero": true,
-   "alt": "Before and after: a greasy stainless gas cooktop, then polished clean"
-  },
-  {
-   "slot": "productsSpray",
-   "page": "/products-we-trust",
-   "section": "For Home Cleaning",
-   "src": "ladyt-129.jpg",
-   "mode": "full",
-   "size": "493x395",
-   "alt": "Clear, streak-free glass shower doors above a clean tub"
-  },
-  {
-   "slot": "productsTools",
-   "page": "/products-we-trust",
-   "section": "For Tools & Equipment",
-   "src": "ladyt-136.jpg",
-   "mode": "full",
-   "size": "493x395",
-   "alt": "A grimy sink strainer in a black kitchen sink, about to be scrubbed"
-  },
-  {
-   "slot": "downtownTip",
-   "page": "/locations/downtown-vancouver",
-   "section": "Made for Downtown Living (balcony tip)",
-   "src": "onepro-006.jpg",
-   "mode": "full",
-   "size": "583x260",
-   "alt": "A clean condo balcony with a glass railing high above the city"
-  },
-  {
-   "slot": "locationsMop",
-   "page": "/locations/downtown-vancouver",
-   "section": "Homes & Workplaces: High-rise condos",
-   "src": "onepro-059.jpg",
-   "mode": "ba",
-   "size": "453x340",
-   "alt": "Before and after: a dusty laminate floor in an empty condo bedroom, then cleaned"
-  },
-  {
-   "slot": "downtownLofts",
-   "page": "/locations/downtown-vancouver",
-   "section": "Homes & Workplaces",
-   "src": "onepro-110.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A clean, empty high-rise bedroom with wood floors and tower views"
-  },
-  {
-   "slot": "northTip",
-   "page": "/locations/north-vancouver",
-   "section": "Built for North Shore Life (rainy-season tip)",
-   "src": "onepro-102.jpg",
-   "mode": "ba",
-   "size": "583x260",
-   "alt": "Before and after: a grubby tile floor and grout, then brightened"
-  },
-  {
-   "slot": "northCondos",
-   "page": "/locations/north-vancouver",
-   "section": "Homes & Workplaces: Lonsdale condos",
-   "src": "onepro-017.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A clean curved condo balcony with a glass railing and a wide city view"
-  },
-  {
-   "slot": "locationsFloor",
-   "page": "/locations/north-vancouver",
-   "section": "Homes & Workplaces",
-   "src": "onepro-039.jpg",
-   "mode": "ba",
-   "size": "453x340",
-   "alt": "Before and after: a dusty hardwood floor by tall windows, then cleaned"
-  },
-  {
-   "slot": "eastTip",
-   "page": "/locations/east-vancouver",
-   "section": "Care for Character Homes (move-out tip)",
-   "src": "onepro-098.jpg",
-   "mode": "ba",
-   "size": "583x260",
-   "alt": "Before and after: paint drips and dust on a dark floor and baseboard, then cleaned"
-  },
-  {
-   "slot": "eastCharacter",
-   "page": "/locations/east-vancouver",
-   "section": "Homes & Workplaces: Character homes",
-   "src": "onepro-119.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A clean, empty room with wood floors and a large window"
-  },
-  {
-   "slot": "eastFamily",
-   "page": "/locations/east-vancouver",
-   "section": "Homes & Workplaces: Family houses",
-   "src": "onepro-051.jpg",
-   "mode": "framed",
-   "size": "453x340",
-   "alt": "A family kitchen with a large island, pendant lights and wood floors, freshly cleaned"
-  },
-  {
-   "slot": "westTip",
-   "page": "/locations/west-vancouver",
-   "section": "Care for View Homes (clear views tip)",
-   "src": "onepro-022.jpg",
-   "mode": "framed",
-   "size": "583x260",
-   "pos": "bottom",
-   "alt": "Clean glass balcony doors opening onto a wide view"
-  },
-  {
-   "slot": "westHillside",
-   "page": "/locations/west-vancouver",
-   "section": "Homes & Workplaces: Hillside view homes",
-   "src": "onepro-099.jpg",
-   "mode": "framed",
-   "size": "453x340",
-   "alt": "A kitchen with a granite island and cream cabinets after a full clean"
-  },
-  {
-   "slot": "westStreets",
-   "page": "/locations/west-vancouver",
-   "section": "Homes & Workplaces: Quiet residential streets",
-   "src": "onepro-087.jpg",
-   "mode": "ba",
-   "size": "453x340",
-   "alt": "Before and after: a staircase with protective covering and dust, then cleaned"
-  },
-  {
-   "slot": "southTip",
-   "page": "/locations/south-vancouver",
-   "section": "Helping Busy Households (new-build tip)",
-   "src": "onepro-033.jpg",
-   "mode": "full",
-   "size": "583x260",
-   "alt": "A newly built home with a wood staircase, hardwood floors and an open kitchen, ready to move in"
-  },
-  {
-   "slot": "southFamily",
-   "page": "/locations/south-vancouver",
-   "section": "Homes & Workplaces: Family homes",
-   "src": "onepro-091.jpg",
-   "mode": "after",
-   "size": "453x340",
-   "alt": "A room with white wainscoting and clean hardwood floors after a renovation clean"
-  },
-  {
-   "slot": "southCondos",
-   "page": "/locations/south-vancouver",
-   "section": "Homes & Workplaces",
-   "src": "onepro-058.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "An empty, cleaned condo room with big windows over the city"
-  },
-  {
-   "slot": "blogCost",
-   "page": "/blog/house-cleaning-cost-vancouver",
-   "section": "Post cover",
-   "src": "onepro-013.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a stained bathroom counter and sink, then cleaned"
-  },
-  {
-   "slot": "blogDepositMoveOut",
-   "page": "/blog/move-out-cleaning-damage-deposit-bc",
-   "section": "Post cover",
-   "src": "onepro-031.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a dusty tile floor and baseboard heater, then wiped clean"
-  },
-  {
-   "slot": "blogStrata",
-   "page": "/blog/strata-cleaning-contract-bc",
-   "section": "Post cover",
-   "src": "onepro-020.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a stained high-rise balcony floor, then cleaned"
-  },
-  {
-   "slot": "blogAirbnb",
-   "page": "/blog/airbnb-turnover-cleaning-checklist-vancouver",
-   "section": "Post cover",
-   "src": "onepro-053.jpg",
-   "mode": "framed",
-   "size": "1200x600",
-   "pos": "centre",
-   "alt": "An empty fridge with clean glass shelves and drawers"
-  },
-  {
-   "slot": "blogDeepCost",
-   "page": "/blog/deep-cleaning-cost-vancouver",
-   "section": "Post cover",
-   "src": "onepro-095.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a grimy black gas range, then cleaned"
-  },
-  {
-   "slot": "blogDamp",
-   "page": "/blog/prevent-mould-damp-vancouver-winter",
-   "section": "Post cover",
-   "src": "onepro-085.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: grout haze and stickers in a bathtub, then scrubbed clean"
-  },
-  {
-   "slot": "blogChoose",
-   "page": "/blog/how-to-choose-a-cleaning-company-vancouver",
-   "section": "Post cover",
-   "src": "onepro-088.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a dusty bathroom sink and toilet, then cleaned"
-  },
-  {
-   "slot": "blogConstruction",
-   "page": "/blog/post-construction-cleaning-guide",
-   "section": "Post cover",
-   "src": "onepro-092.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: a closet full of boxes and debris, then cleared and cleaned"
-  },
-  {
-   "slot": "blogDeepClean",
-   "page": "/blog/deep-clean-vs-regular-clean",
-   "section": "Post cover",
-   "src": "onepro-014.jpg",
-   "mode": "ba",
-   "size": "1200x600",
-   "alt": "Before and after: marks around a bathroom sink, then polished away"
-  },
-  {
-   "slot": "downtownArea",
-   "page": "/locations/downtown-vancouver",
-   "section": "Hero photo",
-   "src": "onepro-x728.jpg",
-   "mode": "full",
-   "size": "480x600",
-   "alt": "A bright condo room with clean floors and a balcony door looking out at a tower"
-  },
-  {
-   "slot": "downtownCard",
-   "page": "/locations",
-   "section": "Area card: Downtown Vancouver",
-   "src": "onepro-x624.jpg",
-   "mode": "full",
-   "size": "700x400",
-   "alt": "A sleek white condo kitchen with a quartz island and a gas cooktop, wiped down and empty"
-  },
-  {
-   "slot": "downtownKitchen",
-   "page": "/locations/downtown-vancouver",
-   "section": "Room by room: kitchens",
-   "src": "onepro-x557.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A condo kitchen with a black marble backsplash and white quartz counters after cleaning"
-  },
-  {
-   "slot": "downtownBath",
-   "page": "/locations/downtown-vancouver",
-   "section": "Room by room: bathrooms",
-   "src": "onepro-x459.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A marble-tiled bathroom with a glass shower and a lit mirror, freshly cleaned"
-  },
-  {
-   "slot": "downtownView",
-   "page": "/locations/downtown-vancouver",
-   "section": "Room by room: suites with a view",
-   "src": "onepro-x532.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "City lights at dusk through the balcony door of a freshly cleaned high-rise suite"
-  },
-  {
-   "slot": "northArea",
-   "page": "/locations/north-vancouver",
-   "section": "Hero photo",
-   "src": "onepro-x353.jpg",
-   "mode": "full",
-   "size": "480x600",
-   "alt": "Sunlight across clean floors in an empty room with a tall window"
-  },
-  {
-   "slot": "northCard",
-   "page": "/locations",
-   "section": "Area card: North Vancouver",
-   "src": "onepro-x441.jpg",
-   "mode": "full",
-   "size": "700x400",
-   "alt": "A bright corner room with clean floors and big windows over a leafy neighbourhood"
-  },
-  {
-   "slot": "northKitchen",
-   "page": "/locations/north-vancouver",
-   "section": "Room by room: kitchens",
-   "src": "onepro-x705.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A white quartz kitchen counter and sink with pale wood cabinets, wiped clean"
-  },
-  {
-   "slot": "northBath",
-   "page": "/locations/north-vancouver",
-   "section": "Room by room: bathrooms",
-   "src": "onepro-x697.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A clean bathroom with a bathtub, a wall-hung vanity and a white toilet"
-  },
-  {
-   "slot": "northLiving",
-   "page": "/locations/north-vancouver",
-   "section": "Room by room: living spaces",
-   "src": "onepro-x309.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "An empty living room with clean floors and sliding doors to the balcony"
-  },
-  {
-   "slot": "eastArea",
-   "page": "/locations/east-vancouver",
-   "section": "Hero photo",
-   "src": "onepro-x741.jpg",
-   "mode": "full",
-   "size": "480x600",
-   "alt": "A living room with hardwood floors, a stone-tiled fireplace and a modern chandelier after a move-out clean"
-  },
-  {
-   "slot": "eastCard",
-   "page": "/locations",
-   "section": "Area card: East Vancouver",
-   "src": "onepro-x486.jpg",
-   "mode": "full",
-   "size": "700x400",
-   "alt": "A white kitchen with shaker cabinets and a stainless range, cleaned and ready for move-in"
-  },
-  {
-   "slot": "eastKitchen",
-   "page": "/locations/east-vancouver",
-   "section": "Room by room: kitchens",
-   "src": "onepro-x494.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A white kitchen with shaker cabinets, a white range and a clean sink"
-  },
-  {
-   "slot": "eastBath",
-   "page": "/locations/east-vancouver",
-   "section": "Room by room: bathrooms",
-   "src": "onepro-x699.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A double vanity with two sinks and a lit mirror cabinet in a marble bathroom"
-  },
-  {
-   "slot": "westArea",
-   "page": "/locations/west-vancouver",
-   "section": "Hero photo",
-   "src": "onepro-x368.jpg",
-   "mode": "full",
-   "size": "480x600",
-   "alt": "A bright room with oak floors, white wainscoting and a stone fireplace"
-  },
-  {
-   "slot": "westCard",
-   "page": "/locations",
-   "section": "Area card: West Vancouver",
-   "src": "onepro-x092.jpg",
-   "mode": "full",
-   "size": "700x400",
-   "alt": "A spacious living room with polished wood floors and a bay window"
-  },
-  {
-   "slot": "westKitchen",
-   "page": "/locations/west-vancouver",
-   "section": "Room by room: kitchens",
-   "src": "onepro-x226.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A condo kitchen with a long quartz island and integrated appliances, cleaned"
-  },
-  {
-   "slot": "westBath",
-   "page": "/locations/west-vancouver",
-   "section": "Room by room: bathrooms",
-   "src": "onepro-x282.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A clean bathroom with a white vanity, a tub and grey tile"
-  },
-  {
-   "slot": "westBright",
-   "page": "/locations/west-vancouver",
-   "section": "Room by room: living spaces",
-   "src": "onepro-x345.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A sunny, empty room with clean floors and a tall window"
-  },
-  {
-   "slot": "southArea",
-   "page": "/locations/south-vancouver",
-   "section": "Hero photo",
-   "src": "onepro-x325.jpg",
-   "mode": "full",
-   "size": "480x600",
-   "alt": "An empty room with a pendant light, clean floors and a tall window"
-  },
-  {
-   "slot": "southCard",
-   "page": "/locations",
-   "section": "Area card: South Vancouver",
-   "src": "onepro-x456.jpg",
-   "mode": "full",
-   "size": "700x400",
-   "alt": "An L-shaped kitchen with wood cabinets, a gas range and a clean double sink"
-  },
-  {
-   "slot": "southKitchen",
-   "page": "/locations/south-vancouver",
-   "section": "Room by room: kitchens",
-   "src": "onepro-x228.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A compact condo kitchen with a gas cooktop and a wall oven, wiped clean"
-  },
-  {
-   "slot": "southBath",
-   "page": "/locations/south-vancouver",
-   "section": "Room by room: bathrooms",
-   "src": "onepro-x342.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A white double vanity with black faucets and a large mirror"
-  },
-  {
-   "slot": "southView",
-   "page": "/locations/south-vancouver",
-   "section": "Room by room: living spaces",
-   "src": "onepro-x433.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A long modern kitchen with built-in ovens beside a wall of windows"
-  },
-  {
-   "slot": "southOffice",
-   "page": "/locations/south-vancouver",
-   "section": "Homes & Workplaces: office spaces",
-   "src": "onepro-x431.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A bright, empty open-plan office with new carpet and a row of windows"
-  },
-  {
-   "slot": "productsLemon",
-   "page": "/products-we-trust",
-   "section": "Natural Products: Fresh Lemon card",
-   "src": "onepro-x099.jpg",
-   "mode": "full",
-   "size": "400x300",
-   "alt": "A spotless white undermount sink and quartz counter"
-  },
-  {
-   "slot": "blogCommercialCost",
-   "page": "/blog/commercial-cleaning-cost-vancouver",
-   "section": "Post cover",
-   "src": "onepro-x417.jpg",
-   "mode": "full",
-   "size": "1200x600",
-   "alt": "An office building stairwell with clean wood-look treads and a white handrail, seen from above"
-  },
-  {
-   "slot": "custodianSuites",
-   "page": "/our-work",
-   "section": "Our Work gallery (moved off its page 2026-11-22)",
-   "src": "onepro-x533.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "An open-plan condo suite with a white kitchen island, cleaned between tenants"
-  },
-  {
-   "slot": "custodianVacuuming",
-   "page": "/custodian-services",
-   "section": "Gallery (wide)",
-   "src": "onepro-x489.jpg",
-   "mode": "full",
-   "size": "928x300",
-   "alt": "A floor cleaner on clean oak floors in a sunlit room with covered furniture",
-   "crop": [
-    0,
-    0.3,
-    1,
-    0.5
-   ]
-  },
-  {
-   "slot": "blogOffice",
-   "page": "/blog/office-cleaning-checklist",
-   "section": "Post cover",
-   "src": "onepro-x198.jpg",
-   "mode": "full",
-   "size": "1200x600",
-   "alt": "A compact kitchen with white cabinets and stainless appliances, wiped clean"
-  },
-  {
-   "slot": "downtownSuites",
-   "page": "/locations/downtown-vancouver",
-   "section": "Homes & Workplaces: furnished suites",
-   "src": "onepro-x529.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A furnished condo living room with a sofa, a round coffee table and a TV unit"
-  },
-  {
-   "slot": "northTownhouses",
-   "page": "/locations/north-vancouver",
-   "section": "Homes & Workplaces: townhouses",
-   "src": "onepro-x358.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A freshly vacuumed carpeted staircase in a townhouse"
-  },
-  {
-   "slot": "eastSuites",
-   "page": "/locations/east-vancouver",
-   "section": "Homes & Workplaces: basement suites",
-   "src": "onepro-x240.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "A bright basement-suite kitchen with white cabinets, a fridge and a small table"
-  },
-  {
-   "slot": "westCondos",
-   "page": "/locations/west-vancouver",
-   "section": "Homes & Workplaces: condos",
-   "src": "onepro-x440.jpg",
-   "mode": "full",
-   "size": "453x340",
-   "alt": "An open condo kitchen with a white island and stainless appliances, with cleaning gear by the wall"
-  },
-  {
-   "slot": "homeBedroomMade",
-   "page": "/home-cleaning",
-   "section": "Every Room: Living spaces & bedrooms",
-   "src": "onepro-y01.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "pos": "top",
-   "alt": "A bedroom with a freshly made bed and a vacuumed carpet"
-  },
-  {
-   "slot": "homeWindowGlass",
-   "page": "/home-cleaning",
-   "section": "Every Room: Glass & windows",
-   "src": "onepro-y02.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "alt": "Clear, streak-free window glass and a wiped sill, looking out over the trees",
-   "pos": "top"
-  },
-  {
-   "slot": "custodianOpenOffice",
-   "page": "/custodian-services",
-   "section": "Clean Spaces, Ready for Business: open offices",
-   "src": "onepro-y03.jpg",
-   "mode": "full",
-   "size": "335x251",
-   "alt": "An open-plan office with carpet tiles and corner windows, vacuumed and cleared"
-  },
-  {
-   "slot": "custodianHallway",
-   "page": "/custodian-services",
-   "section": "Care for Every Kind of Space: Lobbies & common areas",
-   "src": "onepro-y04.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "alt": "A bright office hallway lined with glass-walled rooms, floors cleaned"
-  },
-  {
-   "slot": "custodianMeetingRooms",
-   "page": "/custodian-services",
-   "section": "Care for Every Kind of Space: Offices",
-   "src": "onepro-y05.jpg",
-   "mode": "full",
-   "size": "588x470",
-   "alt": "Glass-walled offices and meeting rooms beside a workstation partition, cleaned"
-  }
- ]
+  "_doc": "Slot -> real job photo. src = file in assets-incoming/raw; mode: full | framed (white border + corner logo) | after | before | ba (before|after side by side, labels and logo cropped out) | pair (src = before photo, src2 = after photo, optional crops: [[x,y,w,h],[x,y,w,h]]). size = desktop slot box (w x h) used for the crop ratio. pos = sharp crop position. See scripts/photos/build-job-photos.mjs.",
+  "slots": [
+    {
+      "slot": "officeHallway",
+      "page": "/",
+      "section": "Our Cleaning Services: commercial card",
+      "old": "commercial/glass-hallway.jpg",
+      "src": "onepro-078.jpg",
+      "mode": "framed",
+      "size": "600x450",
+      "alt": "A bright, empty open-plan office with new carpet tiles after a commercial clean"
+    },
+    {
+      "slot": "homeHero",
+      "page": "/home-cleaning",
+      "section": "Hero",
+      "src": "onepro-029.jpg",
+      "mode": "full",
+      "size": "1440x764",
+      "hero": true,
+      "alt": "A bright living room with a stone fireplace, a sofa and a wall of windows after a deep clean"
+    },
+    {
+      "slot": "homeKitchenSink",
+      "page": "/home-cleaning",
+      "section": "Every Room: Kitchens",
+      "src": "onepro-094.jpg",
+      "mode": "framed",
+      "size": "588x470",
+      "alt": "A spotless white farmhouse sink and quartz counter, with the drawers open after cleaning"
+    },
+    {
+      "slot": "homeBedroom",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-22)",
+      "src": "onepro-050.jpg",
+      "mode": "framed",
+      "size": "588x470",
+      "alt": "A freshly cleaned bedroom with oak floors, grey walls and a console table under the TV"
+    },
+    {
+      "slot": "homeWindowSpray",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-22)",
+      "src": "onepro-015.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a dusty window sill and track, then wiped clean"
+    },
+    {
+      "slot": "homeStove",
+      "page": "/home-cleaning",
+      "section": "Care: Eco-friendly",
+      "src": "onepro-007.jpg",
+      "mode": "full",
+      "size": "389x350",
+      "pos": "left",
+      "alt": "The polished stainless-steel front and control panel of a range after cleaning"
+    },
+    {
+      "slot": "homePro",
+      "page": "/home-cleaning",
+      "section": "Care: Professionals",
+      "src": "onepro-040.jpg",
+      "mode": "framed",
+      "size": "389x350",
+      "pos": "right",
+      "alt": "A cordless wet vacuum cleaning the tile floor of a bright condo with a balcony view"
+    },
+    {
+      "slot": "homePets",
+      "page": "/home-cleaning",
+      "section": "Care: Pet-friendly",
+      "src": "onepro-104.jpg",
+      "mode": "ba",
+      "size": "389x350",
+      "alt": "Before and after: a vacuum brush roll full of pet hair, then the bedroom carpet vacuumed clean"
+    },
+    {
+      "slot": "homeMicrowave",
+      "page": "/home-cleaning",
+      "section": "Gallery",
+      "src": "onepro-064.jpg",
+      "mode": "ba",
+      "size": "456x300",
+      "alt": "Before and after: a stained microwave interior, then degreased and wiped clean",
+      "trim": [0, 0, 0.22, 0]
+    },
+    {
+      "slot": "homeOven",
+      "page": "/home-cleaning",
+      "section": "Gallery",
+      "src": "onepro-030.jpg",
+      "mode": "ba",
+      "size": "456x300",
+      "alt": "Before and after: a greasy oven interior and door glass, then cleaned to a shine"
+    },
+    {
+      "slot": "homeCooktop",
+      "page": "/home-cleaning",
+      "section": "Gallery",
+      "src": "onepro-101.jpg",
+      "mode": "ba",
+      "size": "456x300",
+      "alt": "Before and after: a cooktop edge streaked with grease, then wiped clean"
+    },
+    {
+      "slot": "homeUnloading",
+      "page": "/home-cleaning",
+      "section": "Gallery",
+      "src": "onepro-024.jpg",
+      "mode": "full",
+      "size": "456x300",
+      "alt": "A carpet cleaning machine working across a beige bedroom carpet"
+    },
+    {
+      "slot": "homeDishwasher",
+      "page": "/home-cleaning",
+      "section": "Gallery (wide)",
+      "src": "onepro-034.jpg",
+      "mode": "full",
+      "size": "928x300",
+      "pos": "centre",
+      "alt": "A clean modern kitchen with a long wood island, pendant lights and white cabinets"
+    },
+    {
+      "slot": "homeDrawers",
+      "page": "/home-cleaning",
+      "section": "Gallery (wide)",
+      "src": "onepro-049.jpg",
+      "mode": "framed",
+      "size": "692x300",
+      "pos": "centre",
+      "alt": "A built-in closet with shelves and drawers above a freshly vacuumed carpet"
+    },
+    {
+      "slot": "homeShowerHandle",
+      "page": "/home-cleaning",
+      "section": "Gallery (narrow)",
+      "src": "onepro-047.jpg",
+      "mode": "framed",
+      "size": "220x300",
+      "alt": "A clean walk-in shower with white tile, a black shower set and a wall-hung toilet"
+    },
+    {
+      "slot": "homeDoorFrame",
+      "page": "/home-cleaning",
+      "section": "Gallery (narrow)",
+      "src": "ladyt-131.jpg",
+      "mode": "full",
+      "size": "220x300",
+      "alt": "A wiped-clean double light switch on a white wall"
+    },
+    {
+      "slot": "homeTable",
+      "page": "/home-cleaning",
+      "section": "Gallery (narrow)",
+      "src": "ladyt-138.jpg",
+      "mode": "full",
+      "size": "220x300",
+      "alt": "A gloved hand wiping crumbs and dust off a counter with a green cloth"
+    },
+    {
+      "slot": "deepHero",
+      "page": "/deep-cleaning",
+      "section": "Hero",
+      "src": "onepro-111.jpg",
+      "mode": "full",
+      "size": "1440x686",
+      "hero": true,
+      "alt": "A living room with gleaming dark hardwood floors and a fireplace after a deep clean"
+    },
+    {
+      "slot": "deepKitchen",
+      "page": "/deep-cleaning",
+      "section": "The Hardest-Working Room",
+      "src": "onepro-086.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a dusty stainless gas range, then cleaned and polished"
+    },
+    {
+      "slot": "deepOven",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-103.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: grimy oven racks and floor, then deep cleaned"
+    },
+    {
+      "slot": "moveOutHero",
+      "page": "/move-out-cleaning",
+      "section": "Hero",
+      "src": "onepro-003.jpg",
+      "mode": "full",
+      "size": "1440x686",
+      "hero": true,
+      "alt": "An empty, freshly cleaned condo living room with floor-to-ceiling windows over the river"
+    },
+    {
+      "slot": "moveOutRug",
+      "page": "/move-out-cleaning",
+      "section": "Every Corner",
+      "src": "onepro-038.jpg",
+      "mode": "after",
+      "size": "588x470",
+      "alt": "A bedroom with freshly cleaned carpet showing neat vacuum lines"
+    },
+    {
+      "slot": "moveOutSweeping",
+      "page": "/move-out-cleaning",
+      "section": "Every Corner",
+      "src": "onepro-063.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a fridge with food spills on the shelves, then scrubbed clean"
+    },
+    {
+      "slot": "airbnbHero",
+      "page": "/airbnb-cleaning",
+      "section": "Hero",
+      "src": "onepro-107.jpg",
+      "mode": "full",
+      "size": "1440x766",
+      "hero": true,
+      "alt": "Cleaning gear set down in a high-rise condo with a view of downtown Vancouver and the mountains"
+    },
+    {
+      "slot": "airbnbSheet",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-054.jpg",
+      "mode": "framed",
+      "size": "588x470",
+      "alt": "A media room with freshly groomed carpet and a wall-mounted TV"
+    },
+    {
+      "slot": "airbnbKitchen",
+      "page": "/airbnb-cleaning",
+      "section": "Fresh Rooms",
+      "src": "onepro-100.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "A clean condo kitchen corner with a gas cooktop, a dish rack and under-cabinet lights"
+    },
+    {
+      "slot": "postConstructionHero",
+      "page": "/post-construction-cleaning",
+      "section": "Hero",
+      "src": "onepro-084.jpg",
+      "mode": "framed",
+      "size": "1440x686",
+      "hero": true,
+      "pos": "centre",
+      "alt": "A newly built white kitchen with a large island and pendant lights after a post-construction clean"
+    },
+    {
+      "slot": "postConstructionMop",
+      "page": "/post-construction-cleaning",
+      "section": "Fine Dust Gets Everywhere",
+      "src": "onepro-090.jpg",
+      "mode": "after",
+      "size": "588x470",
+      "alt": "A renovated room with clean hardwood floors after the floor protection came up"
+    },
+    {
+      "slot": "postConstructionKitchen",
+      "page": "/post-construction-cleaning",
+      "section": "Fine Dust Gets Everywhere",
+      "src": "onepro-089.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: counters and drawers covered in renovation dust, then cleaned"
+    },
+    {
+      "slot": "officeHero",
+      "page": "/office-cleaning",
+      "section": "Hero",
+      "src": "onepro-069.jpg",
+      "mode": "full",
+      "size": "1440x686",
+      "hero": true,
+      "alt": "A bright open-plan office with carpet tiles and a row of windows after cleaning"
+    },
+    {
+      "slot": "officeVacuum",
+      "page": "/office-cleaning",
+      "section": "Workspaces Your Team Enjoys",
+      "src": "onepro-070.jpg",
+      "mode": "after",
+      "size": "588x470",
+      "alt": "A newly finished office corridor with glass-walled rooms, cleaned and ready for move-in"
+    },
+    {
+      "slot": "officeMop",
+      "page": "/office-cleaning",
+      "section": "Workspaces Your Team Enjoys",
+      "src": "onepro-073.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: glue marks on a vinyl plank floor, then cleaned off"
+    },
+    {
+      "slot": "strataHero",
+      "page": "/strata-cleaning",
+      "section": "First Impressions (lobbies, hallways & stairwells row; was the hero until 2026-11-29)",
+      "src": "onepro-052.jpg",
+      "mode": "framed",
+      "size": "1440x686",
+      "hero": true,
+      "pos": "centre",
+      "alt": "A bright stairwell with lit steps, a black railing and hanging pendant lights"
+    },
+    {
+      "slot": "strataFloor",
+      "page": "(unused)",
+      "section": "First Impressions (removed 2026-11-29, client feedback)",
+      "src": "onepro-008.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "A condo building beside tall evergreen trees",
+      "pos": "bottom"
+    },
+    {
+      "slot": "strataVacuum",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-018.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a grimy condo balcony floor and railing glass, then cleaned"
+    },
+    {
+      "slot": "custodianHero",
+      "page": "/custodian-services",
+      "section": "Hero",
+      "src": "onepro-077.jpg",
+      "mode": "framed",
+      "size": "1440x794",
+      "hero": true,
+      "pos": "centre",
+      "alt": "A long office corridor with glass-walled rooms after a commercial clean"
+    },
+    {
+      "slot": "custodianTeam",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-22)",
+      "src": "onepro-071.jpg",
+      "mode": "after",
+      "size": "588x470",
+      "alt": "A bright open-plan office with new carpet tiles, cleared and vacuumed"
+    },
+    {
+      "slot": "lobbyEntrance",
+      "page": "/custodian-services",
+      "section": "Clean Spaces, Ready for Business: stairwells",
+      "old": "commercial/lobby-wet-floor.jpg",
+      "src": "onepro-076.jpg",
+      "mode": "framed",
+      "size": "588x470",
+      "alt": "A clean commercial stairwell with wood-look steps and a white handrail"
+    },
+    {
+      "slot": "custodianGlassWall",
+      "page": "/custodian-services",
+      "section": "Care for Every Kind of Space: High-touch surfaces",
+      "src": "onepro-072.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a stair handrail with black grime and fingerprints, then wiped clean"
+    },
+    {
+      "slot": "custodianWindows",
+      "page": "/custodian-services",
+      "section": "Clean Spaces, Ready for Business",
+      "src": "onepro-011.jpg",
+      "mode": "full",
+      "size": "335x251",
+      "alt": "A long, clean shop floor under a skylight"
+    },
+    {
+      "slot": "custodianDusting",
+      "page": "/custodian-services",
+      "section": "Clean Spaces, Ready for Business",
+      "src": "onepro-080.jpg",
+      "mode": "framed",
+      "size": "335x251",
+      "alt": "New fitting rooms with wood floors and mirrors in a cleaned retail store"
+    },
+    {
+      "slot": "custodianScrubber",
+      "page": "/custodian-services",
+      "section": "Gallery",
+      "src": "onepro-074.jpg",
+      "mode": "ba",
+      "size": "456x300",
+      "alt": "Before and after: drywall dust along a carpet edge, then vacuumed away"
+    },
+    {
+      "slot": "custodianCart",
+      "page": "/custodian-services",
+      "section": "Gallery",
+      "src": "onepro-075.jpg",
+      "mode": "ba",
+      "size": "456x300",
+      "alt": "Before and after: drywall mud on a vinyl floor, then removed"
+    },
+    {
+      "slot": "custodianSteps",
+      "page": "(unused)",
+      "section": "Our Work gallery (moved off its page 2026-11-22) (removed 2026-11-29, client feedback)",
+      "src": "onepro-081.jpg",
+      "mode": "framed",
+      "size": "456x300",
+      "alt": "A clean retail corner with black shelving and white walls"
+    },
+    {
+      "slot": "custodianLadder",
+      "page": "/custodian-services",
+      "section": "Gallery",
+      "src": "onepro-068.jpg",
+      "mode": "full",
+      "size": "456x300",
+      "alt": "New wood cabinets with the drawers open, wiped down after installation"
+    },
+    {
+      "slot": "aboutHero",
+      "page": "/about-us",
+      "section": "Hero",
+      "src": "onepro-005.jpg",
+      "mode": "full",
+      "size": "1440x734",
+      "hero": true,
+      "alt": "A spotless modern kitchen with a white island, black cabinets and stainless appliances"
+    },
+    {
+      "slot": "aboutTeam",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-025.jpg",
+      "mode": "full",
+      "size": "451x451",
+      "alt": "A hand using an upholstery tool to clean a carpeted stair"
+    },
+    {
+      "slot": "aboutCrew",
+      "page": "/about-us",
+      "section": "Why Vancouver Chooses S&A: Our Promise",
+      "src": "onepro-096.jpg",
+      "mode": "ba",
+      "size": "451x451",
+      "alt": "Before and after: a dusty bathroom floor and toilet, then scrubbed clean"
+    },
+    {
+      "slot": "aboutWorkplace",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-115.jpg",
+      "mode": "full",
+      "size": "451x451",
+      "alt": "An empty open-concept condo with a clean kitchen and wood floors"
+    },
+    {
+      "slot": "aboutProducts",
+      "page": "/about-us",
+      "section": "Products & Equipment: Cleaning Products",
+      "src": "ladyt-137.jpg",
+      "mode": "full",
+      "size": "608x380",
+      "alt": "A gloved hand holding a scrubbed-clean sink strainer beside a scrub brush"
+    },
+    {
+      "slot": "aboutVan",
+      "page": "/about-us",
+      "section": "Products & Equipment: Cleaning Equipment",
+      "src": "onepro-023.jpg",
+      "mode": "full",
+      "size": "608x380",
+      "alt": "A carpet cleaning machine in a bright, empty bedroom"
+    },
+    {
+      "slot": "gallerySofa",
+      "page": "/about-us",
+      "section": "Spotless Results gallery",
+      "src": "onepro-035.jpg",
+      "mode": "full",
+      "size": "694x432",
+      "alt": "A bright new bathroom with a freestanding tub and a glass shower"
+    },
+    {
+      "slot": "aboutSideboard",
+      "page": "/about-us",
+      "section": "Spotless Results gallery (wide)",
+      "src": "onepro-019.jpg",
+      "mode": "framed",
+      "size": "694x210",
+      "pos": "centre",
+      "alt": "A clean balcony with a black railing looking out over green trees"
+    },
+    {
+      "slot": "galleryMirror",
+      "page": "/about-us",
+      "section": "Spotless Results gallery (wide)",
+      "src": "onepro-041.jpg",
+      "mode": "framed",
+      "size": "694x210",
+      "pos": "bottom",
+      "alt": "A marble-look bathroom with clear shower glass and a tidy vanity"
+    },
+    {
+      "slot": "aboutSweeping",
+      "page": "/about-us",
+      "section": "Spotless Results gallery",
+      "src": "onepro-046.jpg",
+      "mode": "framed",
+      "size": "341x432",
+      "alt": "A bathroom vanity with white subway tile and a glass shower, wiped clean"
+    },
+    {
+      "slot": "aboutVacuuming",
+      "page": "/about-us",
+      "section": "Spotless Results gallery",
+      "src": "onepro-045.jpg",
+      "mode": "framed",
+      "size": "341x432",
+      "alt": "A bedroom corner with fresh vacuum lines on the carpet"
+    },
+    {
+      "slot": "productsSink",
+      "page": "/products-we-trust",
+      "section": "Hero",
+      "src": "onepro-032.jpg",
+      "mode": "ba",
+      "size": "1440x706",
+      "hero": true,
+      "alt": "Before and after: a greasy stainless gas cooktop, then polished clean"
+    },
+    {
+      "slot": "productsSpray",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "ladyt-129.jpg",
+      "mode": "full",
+      "size": "493x395",
+      "alt": "Clear, streak-free glass shower doors above a clean tub"
+    },
+    {
+      "slot": "productsTools",
+      "page": "(unused)",
+      "section": "For Tools & Equipment (removed 2026-11-29, client feedback)",
+      "src": "ladyt-136.jpg",
+      "mode": "full",
+      "size": "493x395",
+      "alt": "A grimy sink strainer in a black kitchen sink, about to be scrubbed"
+    },
+    {
+      "slot": "downtownTip",
+      "page": "/locations/downtown-vancouver",
+      "section": "Made for Downtown Living (balcony tip)",
+      "src": "onepro-006.jpg",
+      "mode": "full",
+      "size": "583x260",
+      "alt": "A clean condo balcony with a glass railing high above the city"
+    },
+    {
+      "slot": "locationsMop",
+      "page": "/locations/downtown-vancouver",
+      "section": "Homes & Workplaces: High-rise condos",
+      "src": "onepro-059.jpg",
+      "mode": "ba",
+      "size": "453x340",
+      "alt": "Before and after: a dusty laminate floor in an empty condo bedroom, then cleaned"
+    },
+    {
+      "slot": "downtownLofts",
+      "page": "/locations/downtown-vancouver",
+      "section": "Homes & Workplaces",
+      "src": "onepro-110.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A clean, empty high-rise bedroom with wood floors and tower views"
+    },
+    {
+      "slot": "northTip",
+      "page": "/locations/north-vancouver",
+      "section": "Built for North Shore Life (rainy-season tip)",
+      "src": "onepro-102.jpg",
+      "mode": "ba",
+      "size": "583x260",
+      "alt": "Before and after: a grubby tile floor and grout, then brightened"
+    },
+    {
+      "slot": "northCondos",
+      "page": "/locations/north-vancouver",
+      "section": "Homes & Workplaces: Lonsdale condos",
+      "src": "onepro-017.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A clean curved condo balcony with a glass railing and a wide city view"
+    },
+    {
+      "slot": "locationsFloor",
+      "page": "/locations/north-vancouver",
+      "section": "Homes & Workplaces",
+      "src": "onepro-039.jpg",
+      "mode": "ba",
+      "size": "453x340",
+      "alt": "Before and after: a dusty hardwood floor by tall windows, then cleaned"
+    },
+    {
+      "slot": "eastTip",
+      "page": "/locations/east-vancouver",
+      "section": "Care for Character Homes (move-out tip)",
+      "src": "onepro-098.jpg",
+      "mode": "ba",
+      "size": "583x260",
+      "alt": "Before and after: paint drips and dust on a dark floor and baseboard, then cleaned"
+    },
+    {
+      "slot": "eastCharacter",
+      "page": "/locations/east-vancouver",
+      "section": "Homes & Workplaces: Character homes",
+      "src": "onepro-119.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A clean, empty room with wood floors and a large window"
+    },
+    {
+      "slot": "eastFamily",
+      "page": "/locations/east-vancouver",
+      "section": "Homes & Workplaces: Family houses",
+      "src": "onepro-051.jpg",
+      "mode": "framed",
+      "size": "453x340",
+      "alt": "A family kitchen with a large island, pendant lights and wood floors, freshly cleaned"
+    },
+    {
+      "slot": "westTip",
+      "page": "/locations/west-vancouver",
+      "section": "Care for View Homes (clear views tip)",
+      "src": "onepro-022.jpg",
+      "mode": "framed",
+      "size": "583x260",
+      "pos": "bottom",
+      "alt": "Clean glass balcony doors opening onto a wide view"
+    },
+    {
+      "slot": "westHillside",
+      "page": "/locations/west-vancouver",
+      "section": "Homes & Workplaces: Hillside view homes",
+      "src": "onepro-099.jpg",
+      "mode": "framed",
+      "size": "453x340",
+      "alt": "A kitchen with a granite island and cream cabinets after a full clean"
+    },
+    {
+      "slot": "westStreets",
+      "page": "/locations/west-vancouver",
+      "section": "Homes & Workplaces: Quiet residential streets",
+      "src": "onepro-087.jpg",
+      "mode": "ba",
+      "size": "453x340",
+      "alt": "Before and after: a staircase with protective covering and dust, then cleaned"
+    },
+    {
+      "slot": "southTip",
+      "page": "/locations/south-vancouver",
+      "section": "Helping Busy Households (new-build tip)",
+      "src": "onepro-033.jpg",
+      "mode": "full",
+      "size": "583x260",
+      "alt": "A newly built home with a wood staircase, hardwood floors and an open kitchen, ready to move in"
+    },
+    {
+      "slot": "southFamily",
+      "page": "/locations/south-vancouver",
+      "section": "Homes & Workplaces: Family homes",
+      "src": "onepro-091.jpg",
+      "mode": "after",
+      "size": "453x340",
+      "alt": "A room with white wainscoting and clean hardwood floors after a renovation clean"
+    },
+    {
+      "slot": "southCondos",
+      "page": "/locations/south-vancouver",
+      "section": "Homes & Workplaces",
+      "src": "onepro-058.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "An empty, cleaned condo room with big windows over the city"
+    },
+    {
+      "slot": "blogCost",
+      "page": "/blog/house-cleaning-cost-vancouver",
+      "section": "Post cover",
+      "src": "onepro-013.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a stained bathroom counter and sink, then cleaned"
+    },
+    {
+      "slot": "blogDepositMoveOut",
+      "page": "/blog/move-out-cleaning-damage-deposit-bc",
+      "section": "Post cover",
+      "src": "onepro-031.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a dusty tile floor and baseboard heater, then wiped clean"
+    },
+    {
+      "slot": "blogStrata",
+      "page": "/blog/strata-cleaning-contract-bc",
+      "section": "Post cover",
+      "src": "onepro-020.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a stained high-rise balcony floor, then cleaned"
+    },
+    {
+      "slot": "blogAirbnb",
+      "page": "/blog/airbnb-turnover-cleaning-checklist-vancouver",
+      "section": "Post cover",
+      "src": "onepro-053.jpg",
+      "mode": "framed",
+      "size": "1200x600",
+      "pos": "centre",
+      "alt": "An empty fridge with clean glass shelves and drawers"
+    },
+    {
+      "slot": "blogDeepCost",
+      "page": "/blog/deep-cleaning-cost-vancouver",
+      "section": "Post cover",
+      "src": "onepro-095.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a grimy black gas range, then cleaned"
+    },
+    {
+      "slot": "blogDamp",
+      "page": "/blog/prevent-mould-damp-vancouver-winter",
+      "section": "Post cover",
+      "src": "onepro-085.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: grout haze and stickers in a bathtub, then scrubbed clean"
+    },
+    {
+      "slot": "blogChoose",
+      "page": "/blog/how-to-choose-a-cleaning-company-vancouver",
+      "section": "Post cover",
+      "src": "onepro-088.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a dusty bathroom sink and toilet, then cleaned"
+    },
+    {
+      "slot": "blogConstruction",
+      "page": "/blog/post-construction-cleaning-guide",
+      "section": "Post cover",
+      "src": "onepro-092.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: a closet full of boxes and debris, then cleared and cleaned"
+    },
+    {
+      "slot": "blogDeepClean",
+      "page": "/blog/deep-clean-vs-regular-clean",
+      "section": "Post cover",
+      "src": "onepro-014.jpg",
+      "mode": "ba",
+      "size": "1200x600",
+      "alt": "Before and after: marks around a bathroom sink, then polished away"
+    },
+    {
+      "slot": "downtownArea",
+      "page": "/locations/downtown-vancouver",
+      "section": "Hero photo",
+      "src": "onepro-x728.jpg",
+      "mode": "full",
+      "size": "480x600",
+      "alt": "A bright condo room with clean floors and a balcony door looking out at a tower"
+    },
+    {
+      "slot": "downtownCard",
+      "page": "/locations",
+      "section": "Area card: Downtown Vancouver",
+      "src": "onepro-x624.jpg",
+      "mode": "full",
+      "size": "700x400",
+      "alt": "A sleek white condo kitchen with a quartz island and a gas cooktop, wiped down and empty"
+    },
+    {
+      "slot": "downtownKitchen",
+      "page": "/locations/downtown-vancouver",
+      "section": "Room by room: kitchens",
+      "src": "onepro-x557.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A condo kitchen with a black marble backsplash and white quartz counters after cleaning"
+    },
+    {
+      "slot": "downtownBath",
+      "page": "/locations/downtown-vancouver",
+      "section": "Room by room: bathrooms",
+      "src": "onepro-x459.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A marble-tiled bathroom with a glass shower and a lit mirror, freshly cleaned"
+    },
+    {
+      "slot": "downtownView",
+      "page": "/locations/downtown-vancouver",
+      "section": "Room by room: suites with a view",
+      "src": "onepro-x532.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "City lights at dusk through the balcony door of a freshly cleaned high-rise suite"
+    },
+    {
+      "slot": "northArea",
+      "page": "/locations/north-vancouver",
+      "section": "Hero photo",
+      "src": "onepro-x353.jpg",
+      "mode": "full",
+      "size": "480x600",
+      "alt": "Sunlight across clean floors in an empty room with a tall window"
+    },
+    {
+      "slot": "northCard",
+      "page": "/locations",
+      "section": "Area card: North Vancouver",
+      "src": "onepro-x441.jpg",
+      "mode": "full",
+      "size": "700x400",
+      "alt": "A bright corner room with clean floors and big windows over a leafy neighbourhood"
+    },
+    {
+      "slot": "northKitchen",
+      "page": "/locations/north-vancouver",
+      "section": "Room by room: kitchens",
+      "src": "onepro-x705.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A white quartz kitchen counter and sink with pale wood cabinets, wiped clean"
+    },
+    {
+      "slot": "northBath",
+      "page": "/locations/north-vancouver",
+      "section": "Room by room: bathrooms",
+      "src": "onepro-x697.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A clean bathroom with a bathtub, a wall-hung vanity and a white toilet"
+    },
+    {
+      "slot": "northLiving",
+      "page": "/locations/north-vancouver",
+      "section": "Room by room: living spaces",
+      "src": "onepro-x309.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "An empty living room with clean floors and sliding doors to the balcony"
+    },
+    {
+      "slot": "eastArea",
+      "page": "/locations/east-vancouver",
+      "section": "Hero photo",
+      "src": "onepro-x741.jpg",
+      "mode": "full",
+      "size": "480x600",
+      "alt": "A living room with hardwood floors, a stone-tiled fireplace and a modern chandelier after a move-out clean"
+    },
+    {
+      "slot": "eastCard",
+      "page": "/locations",
+      "section": "Area card: East Vancouver",
+      "src": "onepro-x486.jpg",
+      "mode": "full",
+      "size": "700x400",
+      "alt": "A white kitchen with shaker cabinets and a stainless range, cleaned and ready for move-in"
+    },
+    {
+      "slot": "eastKitchen",
+      "page": "/locations/east-vancouver",
+      "section": "Room by room: kitchens",
+      "src": "onepro-x494.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A white kitchen with shaker cabinets, a white range and a clean sink"
+    },
+    {
+      "slot": "eastBath",
+      "page": "/locations/east-vancouver",
+      "section": "Room by room: bathrooms",
+      "src": "onepro-x699.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A double vanity with two sinks and a lit mirror cabinet in a marble bathroom"
+    },
+    {
+      "slot": "westArea",
+      "page": "/locations/west-vancouver",
+      "section": "Hero photo",
+      "src": "onepro-x368.jpg",
+      "mode": "full",
+      "size": "480x600",
+      "alt": "A bright room with oak floors, white wainscoting and a stone fireplace"
+    },
+    {
+      "slot": "westCard",
+      "page": "/locations",
+      "section": "Area card: West Vancouver",
+      "src": "onepro-x092.jpg",
+      "mode": "full",
+      "size": "700x400",
+      "alt": "A spacious living room with polished wood floors and a bay window"
+    },
+    {
+      "slot": "westKitchen",
+      "page": "/locations/west-vancouver",
+      "section": "Room by room: kitchens",
+      "src": "onepro-x226.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A condo kitchen with a long quartz island and integrated appliances, cleaned"
+    },
+    {
+      "slot": "westBath",
+      "page": "/locations/west-vancouver",
+      "section": "Room by room: bathrooms",
+      "src": "onepro-x282.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A clean bathroom with a white vanity, a tub and grey tile"
+    },
+    {
+      "slot": "westBright",
+      "page": "/locations/west-vancouver",
+      "section": "Room by room: living spaces",
+      "src": "onepro-x345.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A sunny, empty room with clean floors and a tall window"
+    },
+    {
+      "slot": "southArea",
+      "page": "/locations/south-vancouver",
+      "section": "Hero photo",
+      "src": "onepro-x325.jpg",
+      "mode": "full",
+      "size": "480x600",
+      "alt": "An empty room with a pendant light, clean floors and a tall window"
+    },
+    {
+      "slot": "southCard",
+      "page": "/locations",
+      "section": "Area card: South Vancouver",
+      "src": "onepro-x456.jpg",
+      "mode": "full",
+      "size": "700x400",
+      "alt": "An L-shaped kitchen with wood cabinets, a gas range and a clean double sink"
+    },
+    {
+      "slot": "southKitchen",
+      "page": "/locations/south-vancouver",
+      "section": "Room by room: kitchens",
+      "src": "onepro-x228.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A compact condo kitchen with a gas cooktop and a wall oven, wiped clean"
+    },
+    {
+      "slot": "southBath",
+      "page": "/locations/south-vancouver",
+      "section": "Room by room: bathrooms",
+      "src": "onepro-x342.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A white double vanity with black faucets and a large mirror"
+    },
+    {
+      "slot": "southView",
+      "page": "/locations/south-vancouver",
+      "section": "Room by room: living spaces",
+      "src": "onepro-x433.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A long modern kitchen with built-in ovens beside a wall of windows"
+    },
+    {
+      "slot": "southOffice",
+      "page": "/locations/south-vancouver",
+      "section": "Homes & Workplaces: office spaces",
+      "src": "onepro-x431.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A bright, empty open-plan office with new carpet and a row of windows"
+    },
+    {
+      "slot": "productsLemon",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-29)",
+      "src": "onepro-x099.jpg",
+      "mode": "full",
+      "size": "400x300",
+      "alt": "A spotless white undermount sink and quartz counter"
+    },
+    {
+      "slot": "blogCommercialCost",
+      "page": "/blog/commercial-cleaning-cost-vancouver",
+      "section": "Post cover",
+      "src": "onepro-x417.jpg",
+      "mode": "full",
+      "size": "1200x600",
+      "alt": "An office building stairwell with clean wood-look treads and a white handrail, seen from above"
+    },
+    {
+      "slot": "custodianSuites",
+      "page": "/our-work",
+      "section": "Our Work gallery (moved off its page 2026-11-22)",
+      "src": "onepro-x533.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "An open-plan condo suite with a white kitchen island, cleaned between tenants"
+    },
+    {
+      "slot": "custodianVacuuming",
+      "page": "/custodian-services",
+      "section": "Gallery (wide)",
+      "src": "onepro-x489.jpg",
+      "mode": "full",
+      "size": "928x300",
+      "alt": "A floor cleaner on clean oak floors in a sunlit room with covered furniture",
+      "crop": [0, 0.3, 1, 0.5]
+    },
+    {
+      "slot": "blogOffice",
+      "page": "/blog/office-cleaning-checklist",
+      "section": "Post cover",
+      "src": "onepro-x198.jpg",
+      "mode": "full",
+      "size": "1200x600",
+      "alt": "A compact kitchen with white cabinets and stainless appliances, wiped clean"
+    },
+    {
+      "slot": "downtownSuites",
+      "page": "/locations/downtown-vancouver",
+      "section": "Homes & Workplaces: furnished suites",
+      "src": "onepro-x529.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A furnished condo living room with a sofa, a round coffee table and a TV unit"
+    },
+    {
+      "slot": "northTownhouses",
+      "page": "/locations/north-vancouver",
+      "section": "Homes & Workplaces: townhouses",
+      "src": "onepro-x358.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A freshly vacuumed carpeted staircase in a townhouse"
+    },
+    {
+      "slot": "eastSuites",
+      "page": "/locations/east-vancouver",
+      "section": "Homes & Workplaces: basement suites",
+      "src": "onepro-x240.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "A bright basement-suite kitchen with white cabinets, a fridge and a small table"
+    },
+    {
+      "slot": "westCondos",
+      "page": "/locations/west-vancouver",
+      "section": "Homes & Workplaces: condos",
+      "src": "onepro-x440.jpg",
+      "mode": "full",
+      "size": "453x340",
+      "alt": "An open condo kitchen with a white island and stainless appliances, with cleaning gear by the wall"
+    },
+    {
+      "slot": "homeBedroomMade",
+      "page": "/home-cleaning",
+      "section": "Every Room: Living spaces & bedrooms",
+      "src": "onepro-y01.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "pos": "top",
+      "alt": "A bedroom with a freshly made bed and a vacuumed carpet"
+    },
+    {
+      "slot": "homeWindowGlass",
+      "page": "/home-cleaning",
+      "section": "Every Room: Glass & windows",
+      "src": "onepro-y02.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "Clear, streak-free window glass and a wiped sill, looking out over the trees",
+      "pos": "top"
+    },
+    {
+      "slot": "custodianOpenOffice",
+      "page": "/custodian-services",
+      "section": "Clean Spaces, Ready for Business: open offices",
+      "src": "onepro-y03.jpg",
+      "mode": "full",
+      "size": "335x251",
+      "alt": "An open-plan office with carpet tiles and corner windows, vacuumed and cleared"
+    },
+    {
+      "slot": "custodianHallway",
+      "page": "/custodian-services",
+      "section": "Care for Every Kind of Space: Lobbies & common areas",
+      "src": "onepro-y04.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "A bright office hallway lined with glass-walled rooms, floors cleaned"
+    },
+    {
+      "slot": "custodianMeetingRooms",
+      "page": "/custodian-services",
+      "section": "Care for Every Kind of Space: Offices",
+      "src": "onepro-y05.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "Glass-walled offices and meeting rooms beside a workstation partition, cleaned"
+    },
+    {
+      "slot": "deepCabinet",
+      "page": "/deep-cleaning",
+      "section": "Baseboards, cabinets & sills row",
+      "src": "onepro-y010.jpg",
+      "src2": "onepro-y011.jpg",
+      "mode": "pair",
+      "size": "588x470",
+      "alt": "Before and after: crumbs and stains on the floor of an under-sink cabinet, then wiped clean"
+    },
+    {
+      "slot": "deepBaOven",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y002.jpg",
+      "src2": "onepro-y003.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a greasy oven with baked-on spills, then cleaned to a shine"
+    },
+    {
+      "slot": "deepBaCooktop",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y264.jpg",
+      "src2": "onepro-y265.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a gas cooktop with spills on the grates, then degreased"
+    },
+    {
+      "slot": "deepBaFridgeBin",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y388.jpg",
+      "src2": "onepro-y389.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a fridge drawer caked with old spills, then scrubbed clean"
+    },
+    {
+      "slot": "deepBaVanity",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y022.jpg",
+      "src2": "onepro-y023.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a bathroom counter with rust and soap marks, then cleaned"
+    },
+    {
+      "slot": "deepBaFreezer",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y366.jpg",
+      "src2": "onepro-y367.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: crumbs and spills on a freezer shelf, then wiped clean"
+    },
+    {
+      "slot": "deepBaTub",
+      "page": "/deep-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y219.jpg",
+      "src2": "onepro-y220.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: soap scum and grime in a bathtub corner, then scrubbed white"
+    },
+    {
+      "slot": "moveBaToilet",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y024.jpg",
+      "src2": "onepro-y025.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a stained toilet and dusty floor, then cleaned and shining"
+    },
+    {
+      "slot": "moveBaMicrowave",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y038.jpg",
+      "src2": "onepro-y039.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: food splatter inside a microwave, then wiped clean"
+    },
+    {
+      "slot": "moveBaBaseboard",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y242.jpg",
+      "src2": "onepro-y244.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a scuffed, dusty baseboard, then wiped clean"
+    },
+    {
+      "slot": "moveBaSill",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y104.jpg",
+      "src2": "onepro-y105.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a dusty window sill, then wiped clean"
+    },
+    {
+      "slot": "moveBaCooktop",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y315.jpg",
+      "src2": "onepro-y316.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: a gas cooktop with grates off and grime on the steel, then cleaned and reassembled"
+    },
+    {
+      "slot": "moveBaFridge",
+      "page": "/move-out-cleaning",
+      "section": "Before & after gallery",
+      "src": "onepro-y034.jpg",
+      "src2": "onepro-y035.jpg",
+      "mode": "pair",
+      "size": "600x450",
+      "alt": "Before and after: dirty fridge drawers and shelves, then cleaned and clear"
+    },
+    {
+      "slot": "airbnbBedroom",
+      "page": "/airbnb-cleaning",
+      "section": "Fresh Rooms for the Next Check-In",
+      "src": "onepro-y138.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "A furnished bedroom with a white daybed, a nightstand, a desk and a wardrobe on clean wood-look floors"
+    },
+    {
+      "slot": "airbnbLiving",
+      "page": "/airbnb-cleaning",
+      "section": "Open-plan condo living row",
+      "src": "onepro-y263.jpg",
+      "mode": "full",
+      "size": "588x470",
+      "alt": "An open-plan condo with a white kitchen island, pendant lights and dark wood-look floors"
+    },
+    {
+      "slot": "aboutHomeHalf",
+      "page": "/about-us",
+      "section": "Why Vancouver Chooses S&A: Homes & Workplaces (home)",
+      "src": "onepro-y178.jpg",
+      "mode": "full",
+      "size": "300x451",
+      "alt": "A lived-in condo kitchen with wood cabinets, a breakfast bar and pendant lights, wiped down"
+    },
+    {
+      "slot": "aboutOfficeHalf",
+      "page": "/about-us",
+      "section": "Why Vancouver Chooses S&A: Homes & Workplaces (office)",
+      "src": "onepro-m032.jpg",
+      "mode": "full",
+      "size": "300x451",
+      "crop": [0.26, 0.0, 0.32, 0.47],
+      "alt": "An office with glass-walled rooms and a window looking out onto trees"
+    },
+    {
+      "slot": "strataView",
+      "page": "/strata-cleaning",
+      "section": "Hero",
+      "src": "onepro-m015.jpg",
+      "mode": "full",
+      "size": "1440x766",
+      "hero": true,
+      "alt": "A high-rise condo with floor-to-ceiling windows, clean wood floors and a view over the river and mountains"
+    },
+    {
+      "slot": "strataGym",
+      "page": "/strata-cleaning",
+      "section": "Shared Rooms Residents Use (amenity spaces)",
+      "src": "onepro-m025.jpg",
+      "mode": "ba",
+      "size": "588x470",
+      "alt": "Before and after: a climbing wall in a building gym covered in chalk marks, then the gym room cleaned"
+    },
+    {
+      "slot": "discountsHero",
+      "page": "/discounts",
+      "section": "Hero (TO REPLACE with a photo of helping seniors)",
+      "src": "onepro-y493.jpg",
+      "mode": "full",
+      "size": "1440x620",
+      "alt": "A bright double-height living room with a stone fireplace and a white staircase, freshly cleaned",
+      "hero": true
+    },
+    {
+      "slot": "blogSeniors",
+      "page": "/blog",
+      "section": "Post cover: senior discount",
+      "src": "onepro-y375.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A bright dining area with a modern chandelier, built-in glass cabinets and warm wood floors"
+    },
+    {
+      "slot": "blogMilitary",
+      "page": "/blog",
+      "section": "Post cover: military and veteran discount",
+      "src": "onepro-y410.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A clean white kitchen with a stainless fridge, a black faucet and open upper cabinets"
+    },
+    {
+      "slot": "blogStudents",
+      "page": "/blog",
+      "section": "Post cover: student discount",
+      "src": "onepro-y330.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "An empty condo room with large windows and clean wood-look floors, ready for move-out"
+    },
+    {
+      "slot": "blogFirstResponders",
+      "page": "/blog",
+      "section": "Post cover: first responder and healthcare discount",
+      "src": "onepro-y142.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A clean high-rise condo living room with polished wood floors and tower views"
+    },
+    {
+      "slot": "blogBundles",
+      "page": "/blog",
+      "section": "Post cover: bundle discount",
+      "src": "onepro-y491.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A clean laundry room with a front-load washer and dryer, a farmhouse sink and white cabinets"
+    },
+    {
+      "slot": "blogFriends",
+      "page": "/blog",
+      "section": "Post cover: friends and family discount",
+      "src": "onepro-y065.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A clean open kitchen with a long wood island, pendant lights and white cabinets"
+    },
+    {
+      "slot": "blogRecurring",
+      "page": "/blog",
+      "section": "Post cover: recurring customer discount",
+      "src": "onepro-y091.jpg",
+      "mode": "full",
+      "size": "1200x675",
+      "alt": "A clean kitchen with a white island, black pendant lights and a stainless fridge"
+    }
+  ]
 }

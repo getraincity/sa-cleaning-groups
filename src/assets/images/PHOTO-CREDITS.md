@@ -31,6 +31,10 @@ picture, resized to 800px, and each card links to the brand's site where one is 
 | products/shark-navigator-vacuum.jpg     | sharkninja.ca (Shark Navigator Lift-Away NV380C)               |
 | products/atrix-backpack-vacuum.jpg      | atrix.com (Ergo Pro Cordless Backpack Vacuum)                  |
 | products/vileda-mop-bucket.jpg          | vileda.ca (EasyWring Spin Mop & Bucket System)                 |
+| products/mint-all-purpose.jpg           | mintcleaningproducts.com (All Purpose Cleaner, product page)   |
+| products/bare-home-all-purpose.jpg      | thebarehome.ca (All Purpose Cleaner, Bergamot + Lime)          |
+| products/windex.webp                    | Sent by the client in the feedback doc (2026-11-29)            |
+| products/fresh-lemons.jpg               | Unsplash, Lauren Mancke (unsplash.com/photos/sil2Hx4iupI)      |
 | products/products-lineup-hero.jpg       | The pictures above, lined up on white (Products We Trust hero) |
 | products/cleaning-products-lineup.jpg   | Dawn, Pine-Sol and Lysol pictures above, lined up (About page) |
 
@@ -38,3 +42,8 @@ Added 2026-11-22 (client feedback doc): Dawn, Lysol bathroom cleaner, Windex, Pi
 vacuum, an Atrix backpack vacuum and a Vileda mop and bucket; Bona removed. Windex has no picture
 yet: windex.com blocks automated downloads, so its card shows the brand name until the client
 sends a photo of the bottle they use.
+
+Updated 2026-11-29 (client feedback doc): the client sent a Windex picture; Mint and The Bare
+Home all-purpose cleaners replace the "hospital-grade disinfectants" card; Fresh Lemon now shows
+real lemons (no job-photo source has one, so an Unsplash still life was used; it is not a cleaning
+photo). The page is grouped into Products We Use, Chemicals We Love and Tools & Equipment.

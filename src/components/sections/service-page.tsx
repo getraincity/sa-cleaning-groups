@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AreasStrip } from "@/components/locations/areas-strip";
+import { BeforeAfterGallery } from "@/components/sections/before-after-gallery";
 import { CtaBand } from "@/components/sections/cta-band";
 import { FaqSection } from "@/components/sections/faq-section";
 import { PageHero } from "@/components/sections/page-hero";
@@ -197,6 +198,15 @@ export function ServicePage({ data }: { data: ServicePageData }) {
           alt: row.image.alt,
         }))}
       />
+
+      {data.beforeAfter && (
+        <BeforeAfterGallery
+          className="pt-0"
+          title={data.beforeAfter.title}
+          description={data.beforeAfter.description}
+          items={data.beforeAfter.items}
+        />
+      )}
 
       {/* Who it's for. */}
       <section className={cn("bg-[#f7f5f4] px-5", sectionSpacing.y)}>

@@ -74,3 +74,11 @@ these posts (hub and spoke).
   custodian copy). The strata post says S&A cleans strata common areas (existing copy).
 - Photos: stock only, none showing another company's logo. 4107278 and 4440608 show hands or a
   person from the side rather than a uniformed crew; 6195121 is a posed crew shot.
+
+## Discount posts (2026-11-29), for the client's review
+
+Seven posts, one per discount on /discounts (`src/content/blog-discounts.ts`): seniors,
+military & veterans, students, first responders & healthcare workers, bundles, friends &
+family, recurring customers. No amounts anywhere (the client's rule). To confirm: the copy,
+the dates (all 2026-11-29), "Canadian Armed Forces" on the military post, and whether a
+family member booking for a senior also gets the senior price.
