@@ -114,6 +114,9 @@ export const portfolio: PortfolioCategory[] = [
       jobs.homeTable,
       jobs.aboutHomeHalf,
       jobs.deepCabinet,
+      jobs.blogMilitary,
+      jobs.blogFriends,
+      jobs.blogRecurring,
     ],
   },
   {
@@ -140,6 +143,7 @@ export const portfolio: PortfolioCategory[] = [
       jobs.homeCooktop,
       jobs.moveOutSweeping,
       jobs.blogAirbnb,
+      jobs.blogBundles,
       jobs.aboutProducts,
     ],
   },
@@ -202,6 +206,10 @@ export const portfolio: PortfolioCategory[] = [
       jobs.homeDrawers,
       jobs.blogConstruction,
       jobs.homeDoorFrame,
+      jobs.discountsHero,
+      jobs.blogSeniors,
+      jobs.blogStudents,
+      jobs.blogFirstResponders,
     ],
   },
   {

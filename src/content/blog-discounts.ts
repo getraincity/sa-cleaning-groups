@@ -1,4 +1,4 @@
-import { jobs } from "@/content/job-photos";
+import { discountPhotos } from "@/content/discount-photos";
 import type { Post } from "@/content/blog";
 
 /**
@@ -24,8 +24,8 @@ export const discountPosts: Post[] = [
       "A clean, comfortable home shouldn't be hard work. How our senior discount works, what we can help with, and how to ask for it.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogSeniors,
-    imageAlt: jobs.blogSeniors.alt,
+    image: discountPhotos.seniors,
+    imageAlt: discountPhotos.seniors.alt,
     body: [
       {
         type: "p",
@@ -70,8 +70,8 @@ export const discountPosts: Post[] = [
       "A thank-you to serving members and veterans: a better price on home cleaning, deep cleans and move-out cleans across Greater Vancouver.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogMilitary,
-    imageAlt: jobs.blogMilitary.alt,
+    image: discountPhotos.military,
+    imageAlt: discountPhotos.military.alt,
     body: [
       {
         type: "p",
@@ -106,8 +106,8 @@ export const discountPosts: Post[] = [
       "Moving out of a rental or sharing a place? How our student discount works for move-out cleans, shared homes and condos.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogStudents,
-    imageAlt: jobs.blogStudents.alt,
+    image: discountPhotos.students,
+    imageAlt: discountPhotos.students.alt,
     body: [
       {
         type: "p",
@@ -146,8 +146,8 @@ export const discountPosts: Post[] = [
       "Firefighters, police, paramedics, nurses and care staff look after everyone else. Here's how we can look after your home, at a better price.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogFirstResponders,
-    imageAlt: jobs.blogFirstResponders.alt,
+    image: discountPhotos.firstResponders,
+    imageAlt: discountPhotos.firstResponders.alt,
     body: [
       {
         type: "p",
@@ -191,8 +191,8 @@ export const discountPosts: Post[] = [
       "Pair a deep clean with add-ons, or a move-out with a move-in, and we'll price the bundle for you. Here's how bundles work.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogBundles,
-    imageAlt: jobs.blogBundles.alt,
+    image: discountPhotos.bundles,
+    imageAlt: discountPhotos.bundles.alt,
     body: [
       {
         type: "p",
@@ -231,8 +231,8 @@ export const discountPosts: Post[] = [
       "Heard about us from someone you know, or booking a clean for a loved one? Here's how our friends and family discount works.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogFriends,
-    imageAlt: jobs.blogFriends.alt,
+    image: discountPhotos.friends,
+    imageAlt: discountPhotos.friends.alt,
     body: [
       {
         type: "p",
@@ -274,8 +274,8 @@ export const discountPosts: Post[] = [
       "Booking weekly, bi-weekly or monthly cleans? How our recurring customer discount works and how to set up your plan.",
     category: "Home Cleaning",
     date: "2026-11-29",
-    image: jobs.blogRecurring,
-    imageAlt: jobs.blogRecurring.alt,
+    image: discountPhotos.recurring,
+    imageAlt: discountPhotos.recurring.alt,
     body: [
       {
         type: "p",

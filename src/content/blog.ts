@@ -44,8 +44,8 @@ const allPosts: Post[] = [
       "A clean workplace makes a better first impression and a healthier place to work. Here's what should be cleaned, and how often, to keep your office in shape.",
     category: "Commercial",
     date: "2026-09-22",
-    image: jobs.blogOffice,
-    imageAlt: jobs.blogOffice.alt,
+    image: jobs.custodianTeam,
+    imageAlt: jobs.custodianTeam.alt,
     body: [
       {
         type: "p",

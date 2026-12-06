@@ -312,3 +312,22 @@ The photos taken off these slots stay on `/our-work`.
 | `/products-we-trust` | Fresh Lemon card                                       | `products/fresh-lemons.jpg`                                           | Unsplash (Lauren Mancke); not a cleaning photo                                                             |
 | `/products-we-trust` | Mint, The Bare Home cards                              | `products/mint-all-purpose.jpg`, `products/bare-home-all-purpose.jpg` | Makers' own product pictures                                                                               |
 | removed              |                                                        | `strataFloor`, `custodianSteps`, `productsTools`                      | Street view, shop corner and dirty strainer: the client called them wrong                                  |
+
+## 2026-12-06: photos that match the words (WhatsApp, Matthew)
+
+The client: "for blog and discounts and promo the pics should match the words". The discount
+photos are now of the people each discount is for (Unsplash, not cleaning photos,
+`src/content/discount-photos.ts`); the job photos they replace are on `/our-work` only.
+
+| Page                                                 | Slot                | Was                                           | Now                                                         |
+| ---------------------------------------------------- | ------------------- | --------------------------------------------- | ----------------------------------------------------------- |
+| `/discounts`                                         | Hero                | `jobs/discountsHero.webp` (living room)       | `discounts/hero-seniors.webp` (a senior at home)            |
+| `/discounts` + senior post                           | Seniors / cover     | `jobs/blogSeniors.webp` (empty dining area)   | `discounts/seniors.webp` (a woman with a senior)            |
+| `/discounts` + military post                         | Military & Veterans | `jobs/blogMilitary.webp` (kitchen)            | `discounts/military-veterans.webp` (Canadian veterans)      |
+| `/discounts` + student post                          | Students            | `jobs/blogStudents.webp` (empty room)         | `discounts/students.webp` (students in a lecture hall)      |
+| `/discounts` + first responder post                  | First Responders    | `jobs/blogFirstResponders.webp` (living room) | `discounts/first-responders.webp` (firefighter at the hall) |
+| `/discounts` + bundle post                           | Bundles             | `jobs/blogBundles.webp` (laundry room)        | `discounts/bundles-moving.webp` (moving day)                |
+| `/discounts` + friends & family post                 | Friends & Family    | `jobs/blogFriends.webp` (kitchen)             | `discounts/friends-family.webp` (family meal)               |
+| `/discounts` + recurring post                        | Repeat & Recurring  | `jobs/blogRecurring.webp` (kitchen)           | `discounts/recurring-planner.webp` (monthly planner)        |
+| `/blog/office-cleaning-checklist`                    | Post cover          | `jobs/blogOffice.webp` (compact kitchen)      | `jobs/custodianTeam.webp` (open-plan office)                |
+| `/blog/airbnb-turnover-cleaning-checklist-vancouver` | Post cover          | `jobs/blogAirbnb.webp` (empty fridge)         | `jobs/homeBedroom.webp` (furnished bedroom)                 |
