@@ -1,5 +1,6 @@
 import type { ComponentType, SVGProps } from "react";
-import { jobs, type SitePhoto } from "@/content/job-photos";
+import { discountPhotos } from "@/content/discount-photos";
+import type { SitePhoto } from "@/content/job-photos";
 import {
   CalendarIcon,
   GiftIcon,
@@ -43,7 +44,7 @@ export const discounts: Discount[] = [
     ],
     Icon: HeartIcon,
     post: "senior-cleaning-discount-vancouver",
-    image: jobs.blogSeniors,
+    image: discountPhotos.seniors,
   },
   {
     id: "military",
@@ -57,7 +58,7 @@ export const discounts: Discount[] = [
     ],
     Icon: ShieldCheckIcon,
     post: "military-veteran-cleaning-discount-vancouver",
-    image: jobs.blogMilitary,
+    image: discountPhotos.military,
   },
   {
     id: "students",
@@ -71,7 +72,7 @@ export const discounts: Discount[] = [
     ],
     Icon: CalendarIcon,
     post: "student-cleaning-discount-vancouver",
-    image: jobs.blogStudents,
+    image: discountPhotos.students,
   },
   {
     id: "first-responders",
@@ -85,7 +86,7 @@ export const discounts: Discount[] = [
     ],
     Icon: StethoscopeIcon,
     post: "first-responder-healthcare-cleaning-discount-vancouver",
-    image: jobs.blogFirstResponders,
+    image: discountPhotos.firstResponders,
   },
   {
     id: "bundles",
@@ -99,7 +100,7 @@ export const discounts: Discount[] = [
     ],
     Icon: GiftIcon,
     post: "cleaning-bundle-discount-vancouver",
-    image: jobs.blogBundles,
+    image: discountPhotos.bundles,
   },
   {
     id: "friends-family",
@@ -113,7 +114,7 @@ export const discounts: Discount[] = [
     ],
     Icon: UsersIcon,
     post: "friends-family-referral-cleaning-discount",
-    image: jobs.blogFriends,
+    image: discountPhotos.friends,
   },
   {
     id: "recurring",
@@ -127,6 +128,6 @@ export const discounts: Discount[] = [
     ],
     Icon: RepeatIcon,
     post: "recurring-cleaning-discount-vancouver",
-    image: jobs.blogRecurring,
+    image: discountPhotos.recurring,
   },
 ];

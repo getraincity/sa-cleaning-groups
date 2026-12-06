@@ -674,8 +674,9 @@ export const jobs = {
     strataGymImg,
     "Before and after: a climbing wall in a building gym covered in chalk marks, then the gym room cleaned",
   ),
-  // Discounts page (2026-11-29): hero (TO REPLACE with a photo of helping seniors) and the
-  // covers of the seven discount posts.
+  // Were the Discounts page hero and the discount-post covers (2026-11-29). The client wants
+  // photos there that match the words (WhatsApp, 2026-11-30), so those now come from
+  // src/content/discount-photos.ts and these eight are shown on /our-work only.
   discountsHero: photo(
     discountsHeroImg,
     "A bright double-height living room with a stone fireplace and a white staircase, freshly cleaned",

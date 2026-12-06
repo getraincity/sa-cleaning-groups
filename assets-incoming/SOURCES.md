@@ -155,6 +155,26 @@ Unsplash License (no credit required). Cropped with sharp to 1400x800 (cards) or
 | `areas/south-card.webp`    | `/locations Area card: South`        | https://unsplash.com/photos/7MZ50zlodxM | Alex (@gasstan)   |
 | `areas/south-hero.webp`    | `/locations/south-vancouver Hero`    | https://unsplash.com/photos/w6jlN-4Xg5k | Ibrahim Zada      |
 
+## Discount photos (Unsplash, 2026-12-06)
+
+The client (WhatsApp, 2026-11-30 and 2026-12-03): discount and blog photos must match the words
+("on military it has to show military people", "on students has to show students in
+university"). Photos of people and things, not cleaning photos. Unsplash License (no credit
+required). Cropped with sharp to 2400x1033 (hero) or 1600x1000, WebP q80; the veteran's readable name
+tag in `military-veterans.webp` is blurred. Used in
+`src/content/discount-photos.ts`.
+
+| File                               | Slot                                               | Unsplash photo                          | Photographer              |
+| ---------------------------------- | -------------------------------------------------- | --------------------------------------- | ------------------------- |
+| `discounts/hero-seniors.webp`      | `/discounts` Hero                                  | https://unsplash.com/photos/UWZNnNQjraI | Centre for Ageing Better  |
+| `discounts/seniors.webp`           | `/discounts` Seniors + senior discount post cover  | https://unsplash.com/photos/dMhB7w99ju8 | Age Cymru                 |
+| `discounts/military-veterans.webp` | `/discounts` Military & Veterans + post cover      | https://unsplash.com/photos/BAcFHdFnGJA | Eric Stoynov              |
+| `discounts/students.webp`          | `/discounts` Students + post cover                 | https://unsplash.com/photos/NGLWZV4xOPg | Vitaly Gariev             |
+| `discounts/first-responders.webp`  | `/discounts` First Responders & Healthcare + cover | https://unsplash.com/photos/4rjvbuKguGA | Aidan Bartos              |
+| `discounts/bundles-moving.webp`    | `/discounts` Bundles + post cover                  | https://unsplash.com/photos/RLaaGzDN-xE | Vitaly Gariev             |
+| `discounts/friends-family.webp`    | `/discounts` Friends & Family + post cover         | https://unsplash.com/photos/cfGG0niafjc | National Cancer Institute |
+| `discounts/recurring-planner.webp` | `/discounts` Repeat & Recurring + post cover       | https://unsplash.com/photos/TkHbz4Yk348 | 2H Media                  |
+
 ## 2026-11-29: client feedback doc (before & afters, Airbnb rooms, About, Strata, Discounts)
 
 Pair-mode slots join a separate before photo and after photo from the same post (`src`, `src2`).

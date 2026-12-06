@@ -459,8 +459,8 @@ export const guidePosts: Post[] = [
       "A room-by-room checklist for the gap between check-out and check-in, plus how to schedule cleans around bookings and what to check before you host.",
     category: "Home Cleaning",
     date: "2026-10-22",
-    image: jobs.blogAirbnb,
-    imageAlt: jobs.blogAirbnb.alt,
+    image: jobs.homeBedroom,
+    imageAlt: jobs.homeBedroom.alt,
     body: [
       {
         type: "p",

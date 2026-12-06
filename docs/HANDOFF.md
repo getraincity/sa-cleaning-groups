@@ -3,15 +3,21 @@
 Read this before doing anything. It records how the earlier Claude sessions worked on this site,
 so a new session (or a new account) carries on in exactly the same way.
 
-## 0. Start here: where things stand (2026-11-29)
+## 0. Start here: where things stand (2026-12-06)
 
 - **Live site:** https://sacleaninggroup.ca, deployed by Vercel from `main` about a minute after
-  each merge. The last feature merge was PR #21 (2026-11-20). All work is on `main`.
+  each merge. The last merge was PR #25 (2026-11-29 doc round). The 2026-12-06 WhatsApp round
+  (discount and blog photos that match the words) is on a draft PR until the user says "merge".
 - **Photos:** every cleaning photo is the client's own or a permitted job photo
   (`src/content/job-photos.ts`, 122 slots, each used at most once outside `/our-work`). Don't add
   Unsplash, Pexels or AI _cleaning_ photos; only the sources in `docs/image-permissions.md`.
-  The one exception: neighbourhood scenery on the Locations cards and area heroes is Unsplash
-  (`src/content/area-photos.ts`, 2026-11-22, the user's choice).
+  The exceptions are photos of places, people and things that aren't cleaning photos, from
+  Unsplash: neighbourhood scenery on the Locations cards and area heroes
+  (`src/content/area-photos.ts`), the Fresh Lemon card, and (2026-12-06) the Discounts page and
+  discount-post photos of the people each discount is for (`src/content/discount-photos.ts`).
+- **Photos must match the words** (Matthew, 2026-11-30): on the blog, Discounts and any promo,
+  a photo shows what the title is about (seniors, military people, university students…).
+  Cleaning photos that don't fit go to `/our-work` instead.
 - **Our Work page (`/our-work`, 2026-11-22):** every photo: Homes & Condos room by room, then
   Commercial Spaces by type (offices, shops, stairwells & common areas, new builds)
   (`src/content/portfolio.ts`). Not in the menus; reached from "Come see spaces we've worked on"
@@ -19,7 +25,8 @@ so a new session (or a new account) carries on in exactly the same way.
 - **Discounts page (`/discounts`, 2026-11-23, redesigned 2026-11-29):** under About. Seven
   groups, **no amounts** (the client's rule): visitors mention it and get a better price. Each
   discount is its own section linking to its own blog post (`src/content/discounts.ts`,
-  `src/content/blog-discounts.ts`).
+  `src/content/blog-discounts.ts`); the section photo is the post's cover
+  (`src/content/discount-photos.ts`, 2026-12-06).
 - **Before & after photos (2026-11-29):** `scripts/photos/build-job-photos.mjs` has a `pair`
   mode that joins a separate before photo (`src`) and after photo (`src2`). OnePro's blog posts
   hold many such pairs; `BeforeAfterGallery` shows them on Deep Cleaning and Move-Out.
@@ -29,12 +36,14 @@ so a new session (or a new account) carries on in exactly the same way.
 - **Images are served unoptimized** (`images.unoptimized: true`) because the Vercel image
   quota ran out. Don't turn the optimizer back on; prepare photos at final size (§8, "Blank
   photos on the live site").
-- **Last checks (2026-11-20, after the merge):** tsc, eslint, prettier (src), build, sweep
-  ("no problems", 31 pages × 7 widths), inventory, and `images.mjs` both locally and on the
-  live site ("All 328 images load").
-- **Most recent asks from the user, in order:** fix blank live photos (PR #20) → audit how many
-  stock photos were left (34) → replace all 34 with real job photos (PR #21) → "push and merge
-  as main".
+- **Last checks (2026-12-06, before the PR):** tsc, eslint, prettier (src), build, sweep
+  ("no problems", 40 pages × 7 widths), inventory, `images.mjs` ("All 588 images load").
+  Inventory now flags Google reviewer avatars on `/` and `/about-us`: the reviews widget loads
+  in the sandbox now; they aren't our photos, ignore them.
+- **Most recent asks, in order:** 2026-11-29 doc round (PR #25) → Matthew on WhatsApp
+  (2026-11-30, 12-03): discount and blog photos must match the words → done 2026-12-06 (draft PR).
+- **WhatsApp:** this environment has no WhatsApp connector. The user pastes screenshots of the
+  chat with Matthew Cheah instead; read every one.
 - **Waiting on the client:** §9. The main photo gap is **commercial/office job photos**: the
   permitted sources are used up, so some commercial tiles were reworded to show homes (§8, "No
   stock photos left").
@@ -599,15 +608,40 @@ _Fix:_ slide-in overflow on phones.
 - Still blocked: furnished offices, real commercial spaces in use, strata lobbies/elevators,
   a seniors photo (see §9).
 
-## 9. Waiting on the client (as of 2026-11-29)
+**Matthew's WhatsApp: photos that match the words (2026-12-06)**
 
+- Matthew (2026-11-30, with marked screenshots): "still problems with pics… we've talked about
+  this before". The Discounts hero and Seniors photo and the discount posts on the blog showed
+  empty rooms and kitchens. "U can save these pics on the portfolio but for blog and discounts
+  and promo the pics should match the words." On 2026-12-03: "Not yet… on military it has to
+  show military people, on students has to show students in university."
+- The seven discount sections and posts and the Discounts hero now show who each is for, from
+  Unsplash (not cleaning photos; `src/content/discount-photos.ts`, logged in
+  `assets-incoming/SOURCES.md`): a senior at home (hero), a woman with a senior (Seniors),
+  Canadian veterans with medals and poppies (Military; one veteran's readable name tag is
+  blurred), university students in a lecture hall, a firefighter at the fire hall (First
+  Responders & Healthcare), a couple on moving day (Bundles), a family meal (Friends & Family),
+  a monthly planner (Recurring). The hero overlay is lighter (55%) so the people show.
+- The eight job photos they replaced (`discountsHero`, `blog*` discount slots) are on
+  `/our-work` only.
+- Blog covers audited against their titles: the office checklist now shows an open-plan office
+  (`custodianTeam`, was a compact kitchen) and the Airbnb turnover checklist a furnished bedroom
+  (`homeBedroom`, was an empty fridge). The strata contract post still shows a balcony (no
+  common-area photo left) and the office one is empty: both are asked for (§9).
+- The Google doc had nothing new (still the 2026-11-29 round).
+
+## 9. Waiting on the client (as of 2026-12-06)
+
+- **Photos (2026-12-06 round):**
+  - **the team helping a senior customer**, to replace the Unsplash photo in the Discounts hero;
+  - **a furnished office** for the office-checklist blog cover (empty office for now);
+  - **a strata common area** (lobby, hallway, elevator) for the strata-contract blog cover;
 - **Photos (2026-11-29 round):**
   - **furnished offices** (desks, chairs, people's things): Home "Our Cleaning Services" card,
     Custodian Offices/Lobbies rows and Clean Spaces cards, About Homes & Workplaces office half;
   - **commercial spaces in use** (restaurant, grocery, shop, office, church, warehouse, medical
     centre, hallways, stairs) for Custodian and the Our Work "Commercial Spaces" group;
   - **strata common areas** (elevator, lobby, hallway, gym, meeting room) for Strata;
-  - **helping a senior** for the Discounts hero;
 - **Photos (earlier):**
   - **people cleaning** (black shirts, not looking at the camera) for the About "Our Team" card,
     from the client or the Instagram sources (the sandbox can't read Instagram);
@@ -617,8 +651,8 @@ _Fix:_ slide-in overflow on phones.
     the office-checklist cover and the commercial area tiles, and add them to `/our-work`;
   - **commercial job photos** (offices, meeting rooms, corridors, washrooms, clinics). The
     permitted sources have none left, so Custodian "Open offices" shows "Rental suites", the
-    office-checklist blog cover is a compact kitchen, and the Downtown, North, East and West
-    commercial tiles show homes. Put offices back when these arrive;
+    Downtown, North, East and West commercial tiles show homes. Put offices back when these
+    arrive;
   - Alex & Shaida, for the About founder intro (`src/components/sections/founder-intro.tsx`);
     the client will send it later;
   - a cleaner in a bright condo, for the home hero. The old Webflow site has exactly this

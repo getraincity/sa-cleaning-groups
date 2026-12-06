@@ -5,8 +5,8 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ArrowRightIcon, CheckIcon, GiftIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeader, sectionSpacing } from "@/components/ui/section-header";
+import { discountPhotos } from "@/content/discount-photos";
 import { discounts } from "@/content/discounts";
-import { jobs } from "@/content/job-photos";
 import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
@@ -38,19 +38,19 @@ export default function DiscountsPage() {
         ])}
       />
 
-      {/* Hero over a photo. TO REPLACE: a photo of our team helping a senior customer, from
-          the client (feedback doc, 2026-11-29). */}
+      {/* Hero over a photo of a senior at home (feedback doc, 2026-11-29: "smthg like we help
+          elderly or seniors"). The people sit right of centre, so keep them in frame on phones. */}
       <section className="relative isolate overflow-hidden px-5 pt-[120px] pb-[96px] max-md:pt-[88px] max-md:pb-[64px]">
         <Image
-          src={jobs.discountsHero}
+          src={discountPhotos.hero}
           alt=""
           fill
           loading="eager"
           fetchPriority="high"
           sizes="100vw"
-          className="-z-20 object-cover"
+          className="-z-20 object-cover object-[62%_center]"
         />
-        <div className="absolute inset-0 -z-10 bg-[#000000a6]" />
+        <div className="absolute inset-0 -z-10 bg-[#0000008c]" />
         <div className="mx-auto max-w-[1000px]">
           <SectionHeader
             as="h1"
